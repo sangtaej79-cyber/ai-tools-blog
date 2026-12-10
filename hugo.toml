@@ -3,7 +3,7 @@
 #  Change the site name / URL in the [site] block below, then rebuild.
 # ─────────────────────────────────────────────────────────────────────────────
 
-baseURL = "https://ai-tools-blog.pages.dev/"
+baseURL = "https://ai-tools-blog-a35.pages.dev/"
 title = "AI Tools Blog"
 # Hugo 0.158+ uses `locale` (older versions used `languageCode = "en-us"`).
 locale = "en-US"
