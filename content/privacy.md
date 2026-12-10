@@ -8,13 +8,13 @@ draft: false
 
 **Last updated: 1 December 2026**
 
-This policy explains what information AI Tools Blog collects when you visit, how
+This policy explains what information Practical AI collects when you visit, how
 cookies are used for advertising, and what you can do about it. It applies to this
 website only.
 
 ## Who we are
 
-AI Tools Blog is an independent publication. For any privacy question, write to
+Practical AI is an independent publication. For any privacy question, write to
 {{< email >}}. In this policy, "we", "us", and "our" refer to this site.
 
 ## Information we collect

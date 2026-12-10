@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "How to reach the editor of AI Tools Blog — corrections, questions, and press enquiries."
+description: "How to reach the editor of Practical AI — corrections, questions, and press enquiries."
 date: 2026-12-01
 slug: "contact"
 draft: false

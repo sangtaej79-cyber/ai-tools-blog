@@ -1,4 +1,4 @@
-# AI Tools Blog
+# Practical AI
 
 An English-language static blog about AI assistants and digital tools, built with
 **Hugo** and configured for one-click deployment on **Cloudflare Pages**. The theme
@@ -171,7 +171,7 @@ Everything user-facing lives in `hugo.toml`:
 
 ```toml
 baseURL     = "https://ai-tools-blog.pages.dev/"   # change to the live domain
-title       = "AI Tools Blog"                      # header, footer, titles
+title       = "Practical AI"                     # header, footer, titles
 description = "Practical, tested tips …"           # meta description + hero deck
 heroTitle   = "Get more out of the AI tools you already use."
 author      = "Editorial Team"                     # byline, structured data
@@ -182,8 +182,9 @@ contactEmail = "sangtaej79@gmail.com"              # Contact page + Privacy Poli
 real, monitored inbox is required for AdSense review. Change it once and both pages
 update.
 
-The favicon letter `A` comes from the first character of `title`; replace
-`static/favicon.svg` for a custom mark.
+The favicon letter comes from the first character of `title`, so it reads `P`
+now; the glyph itself is fixed in `static/favicon.svg` — edit that file if the name
+changes again.
 
 ---
 

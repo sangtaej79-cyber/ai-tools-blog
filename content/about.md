@@ -1,12 +1,12 @@
 ---
 title: "About"
-description: "Who writes AI Tools Blog, how posts are put together, and what this site will never do."
+description: "Who writes Practical AI, how posts are put together, and what this site will never do."
 date: 2026-12-01
 slug: "about"
 draft: false
 ---
 
-AI Tools Blog is a small, independent site about using AI assistants and everyday
+Practical AI is a small, independent site about using AI assistants and everyday
 software for real work. No launch coverage, no hype cycles, no listicles assembled
 from press releases.
 
