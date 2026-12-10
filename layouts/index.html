@@ -1,0 +1,49 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">{{ site.Params.heroEyebrow | default "AI · Digital tools · Workflow" }}</p>
+    <h1 class="hero-title">{{ site.Params.heroTitle | default "Get more out of the AI tools you already use." }}</h1>
+    <p class="hero-deck">{{ site.Params.description }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ "/posts/" | relURL }}">Read the posts</a>
+      <a class="btn" href="{{ "/about/" | relURL }}">About this blog</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  {{- with .Content }}
+  <div class="home-intro prose">{{ . }}</div>
+  {{- end }}
+
+  {{- $posts := where site.RegularPages "Section" "posts" }}
+  {{- with $posts }}
+  <section class="section" aria-labelledby="latest-heading">
+    <div class="section-head">
+      <h2 id="latest-heading">Latest posts</h2>
+      <a class="link-more" href="{{ "/posts/" | relURL }}">All posts →</a>
+    </div>
+    <div class="cards">
+      {{- range first 6 . }}
+        {{ partial "card.html" . }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{- with site.Taxonomies.categories }}
+  <section class="section" aria-labelledby="topics-heading">
+    <div class="section-head">
+      <h2 id="topics-heading">Browse by topic</h2>
+    </div>
+    <ul class="chips chips-lg">
+      {{- range .ByCount }}
+      <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span class="count">{{ .Count }}</span></a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  {{ partial "ad-slot.html" . }}
+</div>
+{{ end }}

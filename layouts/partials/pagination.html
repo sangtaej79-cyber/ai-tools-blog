@@ -1,0 +1,16 @@
+{{- $p := .Paginator -}}
+{{- if gt $p.TotalPages 1 }}
+<nav class="pagination" aria-label="Pagination">
+  {{- if $p.HasPrev }}
+  <a class="page-link" href="{{ $p.Prev.URL }}" rel="prev">← Newer posts</a>
+  {{- else }}
+  <span class="page-link is-disabled" aria-hidden="true">← Newer posts</span>
+  {{- end }}
+  <span class="page-count">Page {{ $p.PageNumber }} of {{ $p.TotalPages }}</span>
+  {{- if $p.HasNext }}
+  <a class="page-link" href="{{ $p.Next.URL }}" rel="next">Older posts →</a>
+  {{- else }}
+  <span class="page-link is-disabled" aria-hidden="true">Older posts →</span>
+  {{- end }}
+</nav>
+{{- end }}

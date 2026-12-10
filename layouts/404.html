@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="wrap notfound">
+  <p class="eyebrow">404</p>
+  <h1>That page isn’t here.</h1>
+  <p class="deck">The link may be old, or the address may have a typo. The posts are all still in one place.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="{{ "/posts/" | relURL }}">Browse all posts</a>
+    <a class="btn" href="{{ "/" | relURL }}">Go home</a>
+  </div>
+</section>
+{{ end }}

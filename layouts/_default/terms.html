@@ -1,0 +1,22 @@
+{{ define "main" }}
+<header class="wrap list-head">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}<p class="deck">{{ . }}</p>{{ end }}
+</header>
+
+<div class="wrap">
+  {{- range .Data.Terms.ByCount }}
+  <section class="term-block">
+    <h2 class="term-head">
+      <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+      <span class="count">{{ .Count }}</span>
+    </h2>
+    <ul class="term-posts">
+      {{- range first 5 .Pages }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

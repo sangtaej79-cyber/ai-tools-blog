@@ -1,0 +1,79 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  AI Tools Blog — Hugo configuration
+#  Change the site name / URL in the [site] block below, then rebuild.
+# ─────────────────────────────────────────────────────────────────────────────
+
+baseURL = "https://ai-tools-blog.pages.dev/"
+title = "AI Tools Blog"
+# Hugo 0.158+ uses `locale` (older versions used `languageCode = "en-us"`).
+locale = "en-US"
+defaultContentLanguage = "en"
+
+enableRobotsTXT = true
+enableEmoji = false
+pluralizeListTitles = false
+summaryLength = 28
+
+# Pretty URLs: /my-post-slug/ using the `slug` frontmatter field.
+[permalinks]
+  posts = "/:slug/"
+
+[pagination]
+  pagerSize = 12
+
+# Taxonomy pages: /categories/ai-tools/ and /tags/prompting/
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+  filename = "sitemap.xml"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.goldmark.extensions]
+    typographer = true
+  [markup.highlight]
+    # Class-based highlighting: colours come from assets/css/chroma.css
+    noClasses = false
+    lineNos = false
+    codeFences = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+    ordered = false
+
+[params]
+  # One-line description used in meta tags, the hero and the footer.
+  description = "Practical, tested tips for getting more out of AI assistants and the digital tools you already use."
+
+  # Home page hero copy
+  heroEyebrow = "AI · Digital tools · Workflow"
+  heroTitle = "Get more out of the AI tools you already use."
+
+  # Shown as the byline and in structured data. Use a pen name if you prefer.
+  author = "Editorial Team"
+
+  # Public contact address on the Contact page and in the Privacy Policy.
+  # AdSense reviewers do check that this reaches you — set a real inbox.
+  contactEmail = "hello@example.com"
+
+  # ── Google AdSense ──────────────────────────────────────────────────────────
+  # Leave both empty until your site is approved. Ads never render while empty,
+  # which is exactly what AdSense wants during review.
+  adsenseClient = ""   # e.g. "ca-pub-1234567890123456"
+  adsenseSlot   = ""   # e.g. "1234567890" (in-article display unit)
+
+  # Optional: paste the content value of the google-site-verification meta tag.
+  googleSiteVerification = ""
+
+  # Optional: absolute path of a default social-share image, e.g. "/images/og.png"
+  ogImage = ""
+
+  dateFormat = "Jan 2, 2006"
+
+  [params.footer]
+    blurb = "A small independent blog about using AI tools well — no hype, no sponsored reviews."

@@ -1,0 +1,22 @@
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Node (only if you add tooling later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Local env
+.env
+.env.*

@@ -1,0 +1,241 @@
+# AI Tools Blog
+
+An English-language static blog about AI assistants and digital tools, built with
+**Hugo** and configured for one-click deployment on **Cloudflare Pages**. The theme
+is custom (no external theme or Node dependency), includes everything Google AdSense
+asks for at review time, and is ready for a Markdown-only writing workflow.
+
+```
+Hugo 0.172.0 (extended not required)  ·  no Node, no npm  ·  build time < 1s
+```
+
+---
+
+## 1. Local development
+
+Install Hugo (any one of these):
+
+```bash
+# macOS
+brew install hugo
+# Windows
+winget install Hugo.Hugo.Extended
+# Linux, no package manager: single binary from GitHub releases
+```
+
+Preview with live reload, drafts included:
+
+```bash
+cd ai-tools-blog
+hugo server -D
+# → http://localhost:1313/
+```
+
+Production build (this is exactly what Cloudflare runs):
+
+```bash
+hugo --gc --minify
+```
+
+### Verified build
+
+```
+hugo v0.172.0
+Pages 30 · Static files 3 · Build 0.7s
+0 warnings, 0 errors
+public/ : 25 HTML pages, sitemap.xml, robots.txt, ads.txt, index.xml (RSS)
+```
+
+---
+
+## 2. Deploy on Cloudflare Pages
+
+1. Push this folder to a GitHub repository (e.g. `ai-tools-blog`).
+2. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** →
+   pick the repository.
+3. Use these settings:
+
+| Setting | Value |
+| --- | --- |
+| Framework preset | **Hugo** (or *None*) |
+| Build command | `hugo --gc --minify` |
+| Build output directory | `public` |
+| Root directory | `/` (leave default) |
+| Environment variable | `HUGO_VERSION` = `0.172.0` |
+
+`HUGO_VERSION` matters: without it Cloudflare may install an older Hugo from its
+image, and this config uses `locale` (Hugo 0.158+). Add it under
+**Settings → Environment variables → Production (and Preview)**.
+
+Every push to the production branch rebuilds and deploys in about 30 seconds. Pull
+requests get a preview URL automatically.
+
+### Custom domain
+
+Pages → your project → **Custom domains → Set up a domain**. After the domain is
+live, change `baseURL` in `hugo.toml` to that address and push again — canonical
+URLs, Open Graph URLs, the sitemap and `robots.txt` all follow from it.
+
+---
+
+## 3. Project structure
+
+```
+ai-tools-blog/
+├── hugo.toml                  # site name, URL, author, AdSense IDs — edit here
+├── archetypes/default.md      # template used by `hugo new content`
+├── content/
+│   ├── _index.md              # home page intro
+│   ├── about.md
+│   ├── contact.md
+│   ├── privacy.md             # AdSense-ready privacy policy
+│   └── posts/
+│       ├── _index.md
+│       ├── custom-instructions-that-work.md   # demo post (replace or delete)
+│       └── prompt-library-that-gets-used.md   # demo post (replace or delete)
+├── layouts/
+│   ├── _default/
+│   │   ├── baseof.html        # <html> shell
+│   │   ├── single.html        # post / page
+│   │   ├── list.html          # /posts/ and tag/category term pages
+│   │   ├── terms.html         # /tags/ and /categories/ index
+│   │   └── _markup/           # heading anchors, tables, images, external links
+│   ├── partials/              # head (meta/OG/schema), header, footer, cards, ads
+│   ├── index.html             # home page
+│   ├── 404.html
+│   ├── robots.txt
+│   └── shortcodes/            # {{< email >}}, {{< ad >}}
+├── assets/
+│   ├── css/main.css           # theme (light/dark, responsive, prose styles)
+│   ├── css/chroma.css         # code syntax colours
+│   └── js/theme.js            # theme switch, mobile menu, copy button, TOC spy
+├── static/
+│   ├── ads.txt                # AdSense authorisation (template)
+│   ├── _headers               # Cloudflare cache + security headers
+│   └── favicon.svg
+└── README.md
+```
+
+`public/` and `resources/` are build output and are already in `.gitignore`.
+
+---
+
+## 4. Writing a post
+
+Create the file (or copy an existing post):
+
+```bash
+hugo new content posts/my-new-post.md
+```
+
+Frontmatter is YAML and is a fixed contract — keep these keys:
+
+```yaml
+---
+title: "How to Write Custom Instructions That Actually Change the Output"
+description: "One or two sentences used as the meta description and in post cards."
+date: 2026-12-10
+slug: "custom-instructions-that-work"
+tags: ["prompting", "chatgpt", "productivity"]
+draft: false
+---
+```
+
+| Key | Required | Notes |
+| --- | --- | --- |
+| `title` | yes | The H1. 50–65 characters is the sweet spot for search. |
+| `description` | yes | 140–160 characters. Becomes the meta description and the card text. |
+| `date` | yes | `YYYY-MM-DD`. Controls ordering and the visible date. |
+| `slug` | yes | URL path: `slug: my-post` → `/my-post/`. Lowercase, hyphens only. |
+| `tags` | yes | Array. Creates `/tags/<tag>/` pages. 2–5 tags per post. |
+| `draft` | yes | `true` = hidden from builds unless `-D`. |
+| `categories` | optional | Array. Creates `/categories/<name>/`. Keep to a handful of broad ones. |
+| `image` | optional | Absolute URL or `/images/x.png`. Used for Open Graph. |
+
+Body rules that the layout supports out of the box:
+
+- `##` and `###` headings are auto-linked and feed the table of contents (sidebar on
+  desktop, collapsible block on mobile).
+- Fenced code blocks get syntax colouring and a **Copy** button.
+- Tables are wrapped so they scroll sideways on phones instead of breaking the page.
+- Images render with `loading="lazy"`; if the image has a title, it becomes a caption.
+- External links open in a new tab with `rel="noopener noreferrer"`.
+
+Write in Markdown and push — Cloudflare rebuilds automatically.
+
+---
+
+## 5. Site identity — one file
+
+Everything user-facing lives in `hugo.toml`:
+
+```toml
+baseURL     = "https://ai-tools-blog.pages.dev/"   # change to the live domain
+title       = "AI Tools Blog"                      # header, footer, titles
+description = "Practical, tested tips …"           # meta description + hero deck
+heroTitle   = "Get more out of the AI tools you already use."
+author      = "Editorial Team"                     # byline, structured data
+contactEmail = "hello@example.com"                 # Contact page + Privacy Policy
+```
+
+`contactEmail` is the address shown on **Contact** and in the **Privacy Policy** — a
+real, monitored inbox is required for AdSense review. Change it once and both pages
+update.
+
+The favicon letter `A` comes from the first character of `title`; replace
+`static/favicon.svg` for a custom mark.
+
+---
+
+## 6. AdSense checklist
+
+Already built in:
+
+- **Home / About / Contact / Privacy Policy** in the top nav and the footer.
+- **Privacy Policy** with the Google/AdSense third-party cookie disclosure (DoubleClick
+  DART cookie), personalisation opt-out links (Google Ads Settings, aboutads.info,
+  NAI, Your Online Choices), EEA/UK/Swiss consent wording, US state privacy rights,
+  children's privacy, retention and contact sections.
+- **`/robots.txt`** with a sitemap line, and automatic **`/sitemap.xml`**.
+- **Canonical, description, Open Graph, Twitter card** and **JSON-LD** (`BlogPosting` +
+  `BreadcrumbList` on posts, `WebSite` on the home page) generated from frontmatter.
+- **`/ads.txt`** placeholder.
+- An **AdSense loader and in-article ad unit** that render *nothing* until IDs are set.
+
+Before you apply:
+
+1. **Set `contactEmail`** to a real inbox you check.
+2. **Delete or replace the two demo posts** (`content/posts/*.md`). AdSense rejects
+   sites whose content looks templated; 15–25 original posts is a realistic target.
+3. **Publish the domain** and submit it in AdSense. Review typically takes a few days
+   to two weeks.
+4. **After approval**, paste your publisher ID into `hugo.toml`:
+
+```toml
+adsenseClient = "ca-pub-1234567890123456"
+adsenseSlot   = "1234567890"
+```
+
+and un-comment the line in `static/ads.txt` with the same `pub-…` ID. Commit: ads
+appear on the next deploy, in the spot after each post's body. `{{< ad >}}` can be
+added inside any post for an extra unit.
+
+> Do not enable ads before approval — empty ad slots on a thin site are a common
+> rejection reason. Until `adsenseClient` is set, the templates output no ad markup
+> at all.
+
+---
+
+## 7. Notes
+
+- **No Node.js.** Hugo renders everything; there is nothing to `npm install` and no
+  lockfile to keep in sync.
+- **Dark/light mode** follows the OS by default; the header button overrides it and
+  remembers the choice in `localStorage`.
+- **Caching.** `static/_headers` gives `/assets/*` a one-year immutable cache.
+  Fingerprinted filenames make that safe.
+- **Security headers.** `_headers` sets `nosniff`, `SAMEORIGIN`, HSTS and a
+  Permissions-Policy. No CSP is set on purpose: a strict CSP will block AdSense.
+- **RSS** is at `/index.xml` and linked in the footer.
+- **Version pinning.** The site is tested on Hugo 0.172.0; `HUGO_VERSION` in Cloudflare
+  must match or exceed 0.158 for the `locale` key in `hugo.toml`.

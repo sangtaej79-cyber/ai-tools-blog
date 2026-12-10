@@ -1,0 +1,9 @@
+# ads.txt — Google AdSense authorisation file
+# Served at the site root: https://your-domain.com/ads.txt
+#
+# 1. Apply to AdSense and get your publisher ID (looks like pub-1234567890123456).
+# 2. Replace the ID below and delete the leading "# " from the google.com line.
+# 3. Commit — Cloudflare Pages deploys it within a minute.
+#
+# Until then this file intentionally authorises nobody.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

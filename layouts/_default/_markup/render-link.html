@@ -1,0 +1,6 @@
+{{- $u := .Destination -}}
+{{- if hasPrefix $u "http" -}}
+<a href="{{ $u | safeURL }}" target="_blank" rel="noopener noreferrer">{{ .Text }}{{ with .Title }} ({{ . }}){{ end }}</a>
+{{- else -}}
+<a href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- end -}}

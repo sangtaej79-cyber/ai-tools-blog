@@ -1,0 +1,14 @@
+<article class="card">
+  <a class="card-link" href="{{ .RelPermalink }}">
+    <p class="eyebrow">
+      {{- with .Params.categories }}{{ index . 0 }}{{ else }}{{ .Section | humanize }}{{ end -}}
+    </p>
+    <h2 class="card-title">{{ .Title }}</h2>
+    <p class="card-desc">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</p>
+    <p class="card-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format site.Params.dateFormat }}</time>
+      <span class="dot" aria-hidden="true">·</span>
+      <span>{{ .ReadingTime }} min read</span>
+    </p>
+  </a>
+</article>

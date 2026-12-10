@@ -1,0 +1,37 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="{{ "/" | relURL }}">
+        <span class="brand-mark" aria-hidden="true">{{ substr site.Title 0 1 }}</span>
+        <span class="brand-text">{{ site.Title }}</span>
+      </a>
+      <p class="footer-blurb">{{ site.Params.footer.blurb }}</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <div>
+        <h2 class="footer-head">Explore</h2>
+        <ul>
+          <li><a href="{{ "/" | relURL }}">Home</a></li>
+          <li><a href="{{ "/posts/" | relURL }}">All posts</a></li>
+          <li><a href="{{ "/categories/" | relURL }}">Categories</a></li>
+          <li><a href="{{ "/tags/" | relURL }}">Tags</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head">About</h2>
+        <ul>
+          <li><a href="{{ "/about/" | relURL }}">About</a></li>
+          <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+          <li><a href="{{ "/privacy/" | relURL }}">Privacy Policy</a></li>
+          <li><a href="{{ "index.xml" | relURL }}">RSS feed</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>&copy; {{ now.Format "2006" }} {{ site.Title }}. All rights reserved.</p>
+    <p class="footer-note">Some pages display ads served by Google AdSense. <a href="{{ "/privacy/" | relURL }}">How this site uses cookies</a>.</p>
+  </div>
+</footer>

@@ -1,0 +1,102 @@
+{{- $siteTitle := site.Title -}}
+{{- $tagline := site.Params.description -}}
+
+{{- $pageTitle := $siteTitle -}}
+{{- if not .IsHome -}}
+  {{- if eq .Kind "term" -}}
+    {{- $pageTitle = printf "%s posts" .Title -}}
+  {{- else -}}
+    {{- $pageTitle = .Title -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $metaTitle := cond .IsHome (printf "%s — %s" $siteTitle "AI & digital tool tips") (printf "%s | %s" $pageTitle $siteTitle) -}}
+
+{{- $desc := "" -}}
+{{- with .Description -}}
+  {{- $desc = . -}}
+{{- else -}}
+  {{- if .IsHome -}}
+    {{- $desc = $tagline -}}
+  {{- else if .IsPage -}}
+    {{- $desc = .Summary | plainify | truncate 155 -}}
+  {{- else -}}
+    {{- $desc = printf "%s posts on %s." .Title $siteTitle -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $ogImage := "" -}}
+{{- with .Params.image }}{{ $ogImage = . | absURL }}{{ end -}}
+{{- if not $ogImage }}{{ with site.Params.ogImage }}{{ $ogImage = . | absURL }}{{ end }}{{ end -}}
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $metaTitle }}</title>
+<meta name="description" content="{{ $desc }}">
+{{- with site.Params.author }}
+<meta name="author" content="{{ . }}">
+{{- end }}
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+{{- with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+
+{{- /* Open Graph / Twitter */}}
+<meta property="og:site_name" content="{{ $siteTitle }}">
+<meta property="og:title" content="{{ $metaTitle }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:locale" content="en_US">
+{{- if .IsPage }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- range .Params.tags }}
+<meta property="article:tag" content="{{ . }}">
+{{- end }}
+{{- end }}
+{{- with $ogImage }}
+<meta property="og:image" content="{{ . }}">
+<meta name="twitter:image" content="{{ . }}">
+{{- end }}
+<meta name="twitter:card" content="{{ if $ogImage }}summary_large_image{{ else }}summary{{ end }}">
+<meta name="twitter:title" content="{{ $metaTitle }}">
+<meta name="twitter:description" content="{{ $desc }}">
+
+{{- /* RSS */}}
+{{- with .OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ $siteTitle }}">
+{{- end }}
+
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+
+{{- /* Styles: Chroma syntax colours + site CSS, concatenated into one file */}}
+{{- $chroma := resources.Get "css/chroma.css" }}
+{{- $main := resources.Get "css/main.css" }}
+{{- $bundle := slice $chroma $main | resources.Concat "css/bundle.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $bundle.RelPermalink }}" integrity="{{ $bundle.Data.Integrity }}">
+
+{{- /* Theme applied before first paint, so no light flash on dark screens */}}
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+
+{{- with site.Params.adsenseClient }}
+{{- /* AdSense loader — only emitted once a publisher ID is configured */}}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="{{ . }}">
+{{- end }}
+
+{{ partial "schema.html" . }}
+
+{{- if .IsHome }}
+{{- /* Cloudflare Web Analytics: enable in the Cloudflare dashboard and paste the token in params if you want it */}}
+{{- end }}

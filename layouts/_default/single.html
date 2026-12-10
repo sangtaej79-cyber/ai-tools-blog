@@ -1,0 +1,89 @@
+{{ define "main" }}
+{{- $isPost := eq .Section "posts" -}}
+{{- $showToc := or $isPost (gt .WordCount 700) -}}
+
+{{- $toc := "" -}}
+{{- with .TableOfContents -}}
+  {{- $toc = . | string | replaceRE `<nav id="TableOfContents">\s*` "" | replaceRE `\s*</nav>\s*$` "" -}}
+{{- end -}}
+{{- $hasToc := and $showToc (ne (trim $toc " \n") "") -}}
+
+<article class="post{{ if $hasToc }} post--with-toc{{ end }}">
+  <header class="post-head wrap-narrow">
+    {{- with .Params.categories }}
+    <p class="eyebrow">
+      {{- range $i, $c := . }}{{ if $i }} <span class="dot" aria-hidden="true">·</span> {{ end -}}
+      <a href="{{ printf "/categories/%s/" ($c | urlize) | relURL }}">{{ $c }}</a>{{ end -}}
+    </p>
+    {{- end }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- with .Description }}<p class="post-deck">{{ . }}</p>{{ end }}
+
+    {{- if $isPost }}
+    <p class="post-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format site.Params.dateFormat }}</time>
+      <span class="dot" aria-hidden="true">·</span>
+      <span>{{ .ReadingTime }} min read</span>
+      {{- if and (not .Lastmod.IsZero) (gt .Lastmod.Unix .Date.Unix) }}
+      <span class="dot" aria-hidden="true">·</span>
+      <span>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format site.Params.dateFormat }}</time></span>
+      {{- end }}
+    </p>
+    {{- end }}
+  </header>
+
+  <div class="post-body wrap">
+    <div class="post-main">
+      {{- if $hasToc }}
+      <details class="toc-mobile">
+        <summary>On this page</summary>
+        <div class="toc-mobile-inner">{{ $toc | safeHTML }}</div>
+      </details>
+      {{- end }}
+
+      <div class="prose">
+        {{ .Content }}
+      </div>
+
+      {{ partial "ad-slot.html" . }}
+
+      {{- with .Params.tags }}
+      <footer class="post-tags">
+        <span class="post-tags-label">Filed under</span>
+        {{- range . }}
+        <a class="chip" href="{{ printf "/tags/%s/" (. | urlize) | relURL }}">#{{ . }}</a>
+        {{- end }}
+      </footer>
+      {{- end }}
+
+      {{- if or .PrevInSection .NextInSection }}
+      <nav class="post-nav" aria-label="More posts">
+        {{- with .PrevInSection }}
+        <a class="post-nav-item post-nav-prev" href="{{ .RelPermalink }}">
+          <span class="post-nav-label">← Previous</span>
+          <span class="post-nav-title">{{ .Title }}</span>
+        </a>
+        {{- end }}
+        {{- with .NextInSection }}
+        <a class="post-nav-item post-nav-next" href="{{ .RelPermalink }}">
+          <span class="post-nav-label">Next →</span>
+          <span class="post-nav-title">{{ .Title }}</span>
+        </a>
+        {{- end }}
+      </nav>
+      {{- end }}
+    </div>
+
+    {{- if $hasToc }}
+    <aside class="post-aside">
+      <div class="post-aside-sticky">
+        <nav class="toc" aria-label="On this page">
+          <p class="toc-title">On this page</p>
+          {{ $toc | safeHTML }}
+        </nav>
+      </div>
+    </aside>
+    {{- end }}
+  </div>
+</article>
+{{ end }}
