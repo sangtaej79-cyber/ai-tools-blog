@@ -170,7 +170,7 @@ Write in Markdown and push — Cloudflare rebuilds automatically.
 Everything user-facing lives in `hugo.toml`:
 
 ```toml
-baseURL     = "https://ai-tools-blog.pages.dev/"   # change to the live domain
+baseURL     = "https://readpracticalai.com/"       # change to the live domain
 title       = "Practical AI"                     # header, footer, titles
 description = "Practical, tested tips …"           # meta description + hero deck
 heroTitle   = "Get more out of the AI tools you already use."
