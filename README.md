@@ -175,7 +175,7 @@ title       = "AI Tools Blog"                      # header, footer, titles
 description = "Practical, tested tips …"           # meta description + hero deck
 heroTitle   = "Get more out of the AI tools you already use."
 author      = "Editorial Team"                     # byline, structured data
-contactEmail = "hello@example.com"                 # Contact page + Privacy Policy
+contactEmail = "sangtaej79@gmail.com"              # Contact page + Privacy Policy
 ```
 
 `contactEmail` is the address shown on **Contact** and in the **Privacy Policy** — a
