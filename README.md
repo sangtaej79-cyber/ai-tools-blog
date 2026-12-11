@@ -176,7 +176,7 @@ baseURL     = "https://readpracticalai.com/"       # change to the live domain
 title       = "Practical AI"                     # header, footer, titles
 description = "Practical, tested tips …"           # meta description + hero deck
 heroTitle   = "Get more out of the AI tools you already use."
-author      = "Editorial Team"                     # byline, structured data
+author      = "James J."                            # byline, structured data
 contactEmail = "sangtaej79@gmail.com"              # Contact page + Privacy Policy
 ```
 
