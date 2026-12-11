@@ -92,6 +92,35 @@ BOUNDARIES
 Notice that none of these describe a personality. They describe output. That is the
 difference between instructions that stick and instructions that get ignored.
 
+### One filled-in example
+
+Here is the template completed for the first job in the table, so you can see how
+little each block needs. Every line is something you could check by reading a draft.
+
+```text
+ROLE
+You are a senior account manager writing to clients who have worked with us
+for more than a year. They are busy and they care most about clear next steps.
+
+CONTEXT
+- What we do: we run paid search campaigns for small online shops
+- Terms we use internally: "refresh" means new ad copy, "audit" means a full account review
+- My level: expert, so skip basic explanations
+
+FORMAT
+- Default to one paragraph under 120 words
+- End with exactly one question or request
+- No greeting line beyond "Hi [name],"
+
+BOUNDARIES
+- Never promise results, rankings, or dates I did not give you
+- Do not apologise unless I say we made a mistake
+```
+
+The context block is the one people tend to overfill. Keep it to facts that change how
+the answer should be written. Your company history does not; the fact that the reader
+is an expert does.
+
 ## Three mistakes that cancel the benefit
 
 1. **Writing a biography instead of a brief.** "I am a busy professional who values
@@ -102,6 +131,41 @@ difference between instructions that stick and instructions that get ignored.
    one default and override it in the prompt when you need to.
 3. **Pasting in rules you cannot check.** If you cannot tell whether the rule was
    followed by reading the output, the rule is decoration. Delete it.
+
+## When an instruction gets ignored
+
+Sooner or later a rule you wrote will be skipped. Before rewriting the whole block,
+work out which of these four causes applies. Each one has a different fix.
+
+| What you see | Likely cause | Fix |
+| --- | --- | --- |
+| The rule is followed in short chats but not long ones | The conversation has grown and older context carries less weight | Start a fresh chat for each new task |
+| Two rules seem to fight | A contradiction, such as "detailed" and "brief" | Delete one and state the default plainly |
+| The rule is followed loosely | It is vague, such as "be concise" | Replace it with something countable, such as "under 150 words" |
+| The prompt asked for the opposite | Your message overrode the standing instruction | Expected behaviour; change the prompt, not the settings |
+
+The last row matters. Most assistants treat what you type in the moment as more
+specific than the standing brief, which is usually what you want. If you keep
+overriding the same rule, that rule is the wrong default and should change.
+
+### Write rules as positive instructions
+
+"Use plain words a new hire would understand" is easier to follow than "don't use
+jargon". A positive rule tells the assistant what to produce instead of only what to
+avoid. Keep the "never" lines for the boundaries block, where they belong, and phrase
+the format block as things to do.
+
+## Keep one copy outside the settings box
+
+Paste your instructions into a plain text file as well, with a date at the top. Then,
+when you change a line, you still have the version that worked. Settings boxes do not
+keep a history, and after three edits most people cannot remember what they changed or
+why. The same filing habit is covered in more detail in the guide to
+[building a prompt library you will still use](/prompt-library-that-gets-used/).
+
+If you use separate projects for different clients or jobs, keep one file per project.
+The [ChatGPT Projects guide](/chatgpt-projects-guide/) explains how project-level
+instructions sit alongside your account-wide ones.
 
 ## Test it with one real task
 

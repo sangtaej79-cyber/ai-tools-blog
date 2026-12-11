@@ -82,6 +82,53 @@ Email:
 [paste here]
 ```
 
+### Mark the parts that change
+
+Most saved prompts have a fixed part and a part you swap each time. Put the
+changing parts in square brackets with a plain label, and keep them near the end of
+the prompt. When you paste it, you only have to scan for brackets, and nothing
+important gets left at a placeholder.
+
+| Placeholder style | Example | Good for |
+| --- | --- | --- |
+| Labelled bracket | `[client name]` | Short values you type in |
+| Bracket at the end | `Email: [paste here]` | Long text you paste in one go |
+| Choice list | `[formal / friendly]` | Tone or length that varies between jobs |
+
+Keep it to three placeholders or fewer. A prompt with eight blanks is a form, and
+people skip forms.
+
+## Where to keep the files
+
+The structure above works in any tool that stores plain text and searches file
+names. Pick the one you already open every day, because a library in a tool you
+visit once a week will not get used.
+
+| Where | Strength | Watch out for |
+| --- | --- | --- |
+| A folder of text files (synced drive) | Fast search by file name, works offline, easy to back up | No sharing controls beyond the drive itself |
+| A notes app | Already open on your phone and laptop | Some apps search code blocks poorly; test before you commit |
+| A shared document | Easy for a team to read | One long page is slow to scan; split by job |
+| Saved prompts inside an AI tool | One click from the chat box | Locked to that tool; keep a copy elsewhere |
+
+Whatever you choose, keep a second copy as plain text. Tools change, and a folder of
+`.md` files opens anywhere.
+
+## Turn a good chat into a saved prompt
+
+The best prompts are not written for the library. They come out of a chat that went
+well. When that happens, take two minutes before you close the tab:
+
+1. Scroll back and copy your first message plus any correction you had to make
+   ("shorter", "keep the dates exact").
+2. Merge the corrections into the original prompt as rules, so next time you do not
+   need them.
+3. Replace the specific details with placeholders.
+4. Add the five-line header and save it under a `verb-object.md` name.
+
+Step 2 is where the value is. A prompt that already contains the fixes you
+would otherwise type again is better than the one you started with.
+
 ## A test for whether a prompt belongs
 
 Before saving, ask: *will I run this again within a month?* If not, leave it in the
@@ -103,6 +150,20 @@ scan in one screen per folder.
 
 Deleted prompts are not lost work. They were experiments that answered their
 question.
+
+### Sharing the library with a team
+
+If more than one person uses the folder, add one line to the header: `Owner:` and a
+name. The owner is the only person who edits that prompt; everyone else suggests
+changes to them. Without an owner, two people improve the same prompt in different
+directions and the file ends up with neither version.
+
+Rules that apply to every prompt in a folder, such as a client's style guide, do not
+belong in each file. Put them in the assistant's standing settings instead, using the
+structure in [how to write custom instructions that actually change the
+output](/custom-instructions-that-work/). If your tool supports projects, the
+[ChatGPT Projects guide](/chatgpt-projects-guide/) shows how to give each client its own
+space with those rules attached.
 
 ## What to do next
 
