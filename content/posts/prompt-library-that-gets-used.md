@@ -104,6 +104,12 @@ scan in one screen per folder.
 Deleted prompts are not lost work. They were experiments that answered their
 question.
 
+## What to do next
+
+Pick the one prompt you have retyped most often this month. Save it as a
+`verb-object.md` file with the five-line header, and use it from the file the next
+time instead of rewriting it.
+
 ---
 
 *Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/).*

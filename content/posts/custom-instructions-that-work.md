@@ -118,6 +118,12 @@ enough yet. Tighten the format block first — it produces the fastest visible c
 Then leave it alone for a week. The instinct to keep tweaking is the reason most
 people never find out whether version one worked.
 
+## What to do next
+
+Open your assistant's custom instructions settings now and replace whatever is there
+with just the format block. Run one task you do every week, and only add the other
+three parts once that block is changing the output.
+
 ---
 
 *New here? Start with [what this site covers](/) or read more [AI tool guides](/posts/).*

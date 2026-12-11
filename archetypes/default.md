@@ -1,11 +1,11 @@
 ---
 title: "Your Post Title Here"
-description: "One or two sentences that summarise the post. Used as the meta description and in post cards."
+description: "One or two sentences (120-160 characters) with the concrete takeaway. Used as meta description and card text."
 date: {{ .Date }}
 slug: "your-post-slug"
 tags: ["prompting", "productivity"]
-# categories: ["AI Tools"]   # optional; keeps taxonomy pages tidy
-draft: true
+categories: ["AI Tools"]   # use "AI Tools" or "Workflow"
+draft: true   # set to false when the post is ready to publish
 ---
 
 Open with the problem in one short paragraph. Do not introduce yourself.

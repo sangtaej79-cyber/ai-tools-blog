@@ -89,6 +89,7 @@ ai-tools-blog/
 │   ├── about.md
 │   ├── contact.md
 │   ├── privacy.md             # AdSense-ready privacy policy
+│   ├── disclaimer.md
 │   └── posts/
 │       ├── _index.md
 │       ├── custom-instructions-that-work.md   # demo post (replace or delete)
@@ -137,6 +138,7 @@ description: "One or two sentences used as the meta description and in post card
 date: 2026-12-10
 slug: "custom-instructions-that-work"
 tags: ["prompting", "chatgpt", "productivity"]
+categories: ["AI Tools"]
 draft: false
 ---
 ```
@@ -148,8 +150,8 @@ draft: false
 | `date` | yes | `YYYY-MM-DD`. Controls ordering and the visible date. |
 | `slug` | yes | URL path: `slug: my-post` → `/my-post/`. Lowercase, hyphens only. |
 | `tags` | yes | Array. Creates `/tags/<tag>/` pages. 2–5 tags per post. |
-| `draft` | yes | `true` = hidden from builds unless `-D`. |
-| `categories` | optional | Array. Creates `/categories/<name>/`. Keep to a handful of broad ones. |
+| `categories` | yes | `["AI Tools"]` or `["Workflow"]`. Creates `/categories/<name>/`. |
+| `draft` | yes | `true` = hidden from builds unless `-D`. Set `false` to publish. |
 | `image` | optional | Absolute URL or `/images/x.png`. Used for Open Graph. |
 
 Body rules that the layout supports out of the box:
@@ -192,40 +194,48 @@ changes again.
 
 Already built in:
 
-- **Home / About / Contact / Privacy Policy** in the top nav and the footer.
+- **Home / About / Contact / Privacy Policy** in the top nav and the footer, plus a
+  **Disclaimer** page in the footer.
 - **Privacy Policy** with the Google/AdSense third-party cookie disclosure (DoubleClick
   DART cookie), personalisation opt-out links (Google Ads Settings, aboutads.info,
   NAI, Your Online Choices), EEA/UK/Swiss consent wording, US state privacy rights,
   children's privacy, retention and contact sections.
-- **`/robots.txt`** with a sitemap line, and automatic **`/sitemap.xml`**.
+- **`/robots.txt`** with a sitemap line, and automatic **`/sitemap.xml`** (tag and
+  category listing pages are left out of it on purpose).
 - **Canonical, description, Open Graph, Twitter card** and **JSON-LD** (`BlogPosting` +
   `BreadcrumbList` on posts, `WebSite` on the home page) generated from frontmatter.
 - **`/ads.txt`** placeholder.
 - An **AdSense loader and in-article ad unit** that render *nothing* until IDs are set.
 
-Before you apply:
+Before you apply (or before adding this site to an existing AdSense account):
 
 1. **Set `contactEmail`** to a real inbox you check.
-2. **Delete or replace the two demo posts** (`content/posts/*.md`). AdSense rejects
-   sites whose content looks templated; 15–25 original posts is a realistic target.
-3. **Publish the domain** and submit it in AdSense. Review typically takes a few days
-   to two weeks.
-4. **After approval**, paste your publisher ID into `hugo.toml`:
+2. **Delete or replace the two demo posts** if they no longer fit. AdSense rejects
+   sites whose content looks thin or templated; 15–25 original posts is a realistic
+   target.
+3. **Paste your publisher ID** into `hugo.toml` and push. This only adds the AdSense
+   loader script and the `google-adsense-account` meta tag — no ad units render while
+   `adsenseSlot` is empty — and it is what AdSense uses to verify the site:
 
 ```toml
-adsenseClient = "ca-pub-1234567890123456"
-adsenseSlot   = "1234567890"
+adsenseClient = "ca-pub-1234567890123456"   # AdSense → Account → Account information
+adsenseSlot   = ""                          # leave empty for now
 ```
 
-and un-comment the line in `static/ads.txt` with the same `pub-…` ID. Commit: ads
-appear on the next deploy, in the spot after each post's body. `{{< ad >}}` can be
-added inside any post for an extra unit.
+4. **Update `static/ads.txt`**: replace `pub-0000000000000000` with your own `pub-…`
+   ID (same digits as `adsenseClient`, without `ca-`) and delete the leading `# `.
+5. **Add the site in AdSense** (Sites → Add site), request review, and wait. Review
+   typically takes a few days to a few weeks.
 
-> Do not enable ads before approval — empty ad slots on a thin site are a common
-> rejection reason. Until `adsenseClient` is set, the templates output no ad markup
-> at all.
+After the site is approved:
 
----
+- Turn on **Auto ads** in AdSense (works with the loader alone), and/or
+- Create an in-article display unit in AdSense (Ads → By ad unit), and paste its slot
+  ID into `adsenseSlot`. Ads then appear after each post's body. `{{< ad >}}` can be
+  added inside any post for an extra unit.
+
+> An AdSense account approved for another site does not cover this domain
+> automatically: each new domain is added and reviewed separately under Sites.
 
 ## 7. Notes
 

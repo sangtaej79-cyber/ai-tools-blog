@@ -31,6 +31,14 @@ summaryLength = 28
   priority = 0.5
   filename = "sitemap.xml"
 
+# Keep near-empty tag/category listing pages out of the sitemap so search
+# engines focus on real posts and pages. The pages themselves still work.
+[[cascade]]
+  [cascade.sitemap]
+    disable = true
+  [cascade.target]
+    kind = "{taxonomy,term}"
+
 [markup]
   [markup.goldmark.renderer]
     unsafe = false
@@ -62,8 +70,11 @@ summaryLength = 28
   contactEmail = "sangtaej79@gmail.com"
 
   # ── Google AdSense ──────────────────────────────────────────────────────────
-  # Leave both empty until your site is approved. Ads never render while empty,
-  # which is exactly what AdSense wants during review.
+  # adsenseClient alone adds the AdSense loader + verification meta tag to every
+  # page (needed to add/verify this site in AdSense, and for Auto ads).
+  # adsenseSlot additionally places an in-article ad unit after each post body.
+  # Find both in AdSense: Account > Account information (publisher ID) and
+  # Ads > By ad unit (slot ID). Also update static/ads.txt with the same pub ID.
   adsenseClient = ""   # e.g. "ca-pub-1234567890123456"
   adsenseSlot   = ""   # e.g. "1234567890" (in-article display unit)
 
