@@ -14,8 +14,21 @@ file you need was uploaded three weeks ago in a chat you cannot find, and every 
 conversation starts with you pasting the same background again.
 
 Projects fix this by giving each ongoing job its own space: its own chats, its own
-files, and its own instructions. This guide covers how to set one up so it actually
-keeps work apart, and what to put where.
+files, and its own instructions. Here is the short version, and the rest of this
+guide explains each step.
+
+### Quick setup
+
+1. Make **one project per ongoing job** (a client, a report, a course), not per
+   broad topic.
+2. Create it from **New project** in the sidebar, then open **•••** →
+   **Project settings**.
+3. Write **five to ten lines of project instructions**: who the work is for, format
+   rules, and what to avoid.
+4. Upload **only files you will reuse**, such as a style guide, a brief, and a
+   couple of good examples.
+5. Use **project-only memory** for client or confidential work.
+6. Run one real task you have done before and fix what it got wrong.
 
 ## What a project is (and is not)
 
@@ -190,6 +203,25 @@ the difference.
 | Wrong file used | Files have similar names, no descriptions | Rename files and describe each one in the instructions |
 | Old client details appear | Default memory mode | Use project-only memory for client work |
 | Project feels cluttered | Too many one-off chats and drafts | Archive finished chats, delete outdated files |
+
+## FAQ
+
+### Do project instructions replace my custom instructions?
+
+Only inside that project. Project instructions apply to the chats in that project and
+take priority there. Everywhere else, your general custom instructions still apply.
+
+### Can I add a chat I already started?
+
+Yes. Drag it from the sidebar onto the project, or open the chat's **•••** menu and
+choose **Move to project**. The exception is chats started with a custom GPT, which
+cannot be moved into a project.
+
+### Do Projects work on the free plan and on my phone?
+
+OpenAI's help article lists Projects on all plans, including Free, on web and mobile.
+Limits such as the number of files per project differ by plan, so check the current
+article if you rely on a specific number.
 
 ## What to do next
 

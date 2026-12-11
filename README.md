@@ -165,6 +165,14 @@ Body rules that the layout supports out of the box:
 
 Write in Markdown and push — Cloudflare rebuilds automatically.
 
+Before every push, follow [`docs/POST-QUALITY-CHECKLIST.md`](docs/POST-QUALITY-CHECKLIST.md)
+and run the checks:
+
+```bash
+python3 scripts/check_posts.py   # frontmatter, links, length, markers, AI-tell scan
+hugo --gc --minify               # must finish with 0 errors
+```
+
 ---
 
 ## 5. Site identity — one file

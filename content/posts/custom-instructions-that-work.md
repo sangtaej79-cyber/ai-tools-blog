@@ -1,6 +1,6 @@
 ---
 title: "How to Write Custom Instructions That Actually Change the Output"
-description: "Most custom instruction boxes get filled once and ignored. A four-part structure — role, context, format, boundaries — makes the assistant follow them."
+description: "Most custom instruction boxes get filled once and ignored. A four-part structure (role, context, format, boundaries) makes the assistant follow them."
 date: 2026-12-10
 slug: "custom-instructions-that-work"
 tags: ["prompting", "chatgpt", "claude", "productivity"]
@@ -35,8 +35,8 @@ itself, not in the settings.
 
 In most assistants the field lives under **Settings → Personalization**,
 **Custom instructions**, or a profile menu. Some tools call it a "system prompt" or
-"project instructions". The wording differs; the behaviour is the same — text that
-is prepended to every conversation you start.
+"project instructions". The wording differs, but the idea is the same: text that
+applies to every conversation you start.
 
 If a tool only supports per-project instructions, create one project per recurring
 job and keep each set of instructions short.
@@ -54,8 +54,9 @@ format rule sensibly.
 | Format | What should the output look like? | Default length, structure, and what to avoid |
 | Boundaries | What must never happen? | Claims to avoid, tone to skip, topics to flag |
 
-Keep the whole thing under roughly 250 words. Past that, models start dropping the
-middle — and you cannot tell which part got dropped.
+Keep the whole thing short; roughly 250 words is a sensible ceiling. Long
+instruction blocks are harder to follow consistently, and when a rule gets skipped
+you cannot easily tell which one.
 
 ## A template you can paste
 
@@ -113,7 +114,7 @@ questions:
 - Could I have gotten this result by editing a generic draft in less time?
 
 If the answer to the third question is yes, your instructions are not specific
-enough yet. Tighten the format block first — it produces the fastest visible change.
+enough yet. Tighten the format block first, because it produces the most visible change.
 
 Then leave it alone for a week. The instinct to keep tweaking is the reason most
 people never find out whether version one worked.
@@ -126,4 +127,4 @@ three parts once that block is changing the output.
 
 ---
 
-*New here? Start with [what this site covers](/) or read more [AI tool guides](/posts/).*
+*Related: [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/) and [how to build a prompt library you will still use](/prompt-library-that-gets-used/).*

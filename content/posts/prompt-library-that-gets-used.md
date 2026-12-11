@@ -9,7 +9,7 @@ draft: false
 ---
 
 Everyone builds a prompt library. Almost nobody opens it twice. The prompts are
-rarely the problem — retrieval is. If finding the right prompt takes longer than
+rarely the problem. Retrieval is. If finding the right prompt takes longer than
 rewriting it from scratch, the library is already dead.
 
 This is the minimum structure that keeps one usable: short names, one folder per
@@ -46,7 +46,7 @@ prompts/
 ```
 
 Filenames are the search index. Write them as `verb-object.md` and never rename a
-file to "final" or "v2" — put the version inside.
+file to "final" or "v2". Put the version inside.
 
 ### The five-line header
 
@@ -112,4 +112,4 @@ time instead of rewriting it.
 
 ---
 
-*Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/).*
+*Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/) and [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/).*
