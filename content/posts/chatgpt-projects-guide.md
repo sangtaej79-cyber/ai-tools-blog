@@ -27,6 +27,8 @@ A project in ChatGPT is a container for related chats. Inside it you can keep:
 - **A memory setting** that controls whether the project can draw on the rest of
   your ChatGPT history
 
+![Diagram of a ChatGPT project with four parts: instructions, files, memory setting, and chats](/images/posts/chatgpt-project-structure.svg "What goes inside a project, and what each part is for")
+
 It is not a separate assistant and it does not run on its own. It is closer to a
 folder that also carries a standing brief. The value comes from deciding what goes
 in each part, which is what the rest of this guide is about.

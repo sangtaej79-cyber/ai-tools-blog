@@ -1,0 +1,16 @@
+{{- /* Related posts: Hugo's related-content index (tags, categories, keywords). Falls back to the newest other posts. */ -}}
+{{- $related := site.RegularPages.Related . | first 3 -}}
+{{- if lt (len $related) 3 -}}
+  {{- $others := where (where site.RegularPages "Section" "posts") "Permalink" "ne" .Permalink -}}
+  {{- $related = $related | union (first 3 $others) | first 3 -}}
+{{- end -}}
+{{- with $related }}
+<section class="related" aria-labelledby="related-title">
+  <h2 id="related-title" class="related-title">Related guides</h2>
+  <div class="cards">
+    {{- range . }}
+    {{ partial "card.html" . }}
+    {{- end }}
+  </div>
+</section>
+{{- end }}

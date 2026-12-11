@@ -72,6 +72,8 @@
         {{- end }}
       </nav>
       {{- end }}
+
+      {{- if $isPost }}{{ partial "related.html" . }}{{ end }}
     </div>
 
     {{- if $hasToc }}

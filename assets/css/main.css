@@ -948,3 +948,12 @@ h3:hover .heading-anchor,
   .post-body { max-width: none; }
   .prose a { color: #000; text-decoration: underline; }
 }
+
+/* Related guides under each post */
+.related { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+.related-title { font-size: 1.15rem; margin: 0 0 1rem; }
+.related .cards { grid-template-columns: 1fr; }
+.related .card-title { font-size: 1.05rem; }
+
+/* Diagrams in posts keep a light canvas in dark mode */
+.prose img[src$=".svg"] { background: #ffffff; border-radius: var(--radius-sm); }

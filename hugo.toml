@@ -39,6 +39,21 @@ summaryLength = 28
   [cascade.target]
     kind = "{taxonomy,term}"
 
+# Related posts under each article: matched on tags first, then categories.
+[related]
+  includeNewer = true
+  threshold = 50
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 50
+  [[related.indices]]
+    name = "date"
+    weight = 10
+
 [markup]
   [markup.goldmark.renderer]
     unsafe = false
@@ -82,7 +97,7 @@ summaryLength = 28
   googleSiteVerification = ""
 
   # Optional: absolute path of a default social-share image, e.g. "/images/og.png"
-  ogImage = ""
+  ogImage = "/images/og-default.png"
 
   dateFormat = "Jan 2, 2006"
 

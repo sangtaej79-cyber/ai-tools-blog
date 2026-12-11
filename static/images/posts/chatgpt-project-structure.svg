@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">What goes inside a ChatGPT project</title>
+  <desc id="d">A project holds four parts: instructions with rules for every chat, files with reference material you reuse, a memory setting, and the chats for that one job.</desc>
+  <rect width="720" height="400" fill="#ffffff"/>
+  <rect x="20" y="20" width="680" height="360" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="44" y="58" font-size="20" font-weight="700" fill="#16181d">Project: one ongoing job</text>
+  <text x="44" y="82" font-size="14" fill="#565c66">e.g. "Acme newsletter", not "Marketing"</text>
+  <g>
+    <rect x="44" y="104" width="308" height="122" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+    <text x="64" y="136" font-size="17" font-weight="700" fill="#2456d6">Instructions</text>
+    <text x="64" y="162" font-size="14" fill="#16181d">Rules for every chat in the project</text>
+    <text x="64" y="184" font-size="14" fill="#565c66">Tone, length, format, "never do"</text>
+    <text x="64" y="206" font-size="14" fill="#565c66">Override general custom instructions</text>
+  </g>
+  <g>
+    <rect x="368" y="104" width="308" height="122" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+    <text x="388" y="136" font-size="17" font-weight="700" fill="#16181d">Files</text>
+    <text x="388" y="162" font-size="14" fill="#16181d">Reference material you reuse</text>
+    <text x="388" y="184" font-size="14" fill="#565c66">Style guide, brief, good examples</text>
+    <text x="388" y="206" font-size="14" fill="#565c66">Delete old versions</text>
+  </g>
+  <g>
+    <rect x="44" y="242" width="308" height="114" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+    <text x="64" y="274" font-size="17" font-weight="700" fill="#16181d">Memory setting</text>
+    <text x="64" y="300" font-size="14" fill="#16181d">Default: can use your wider history</text>
+    <text x="64" y="322" font-size="14" fill="#16181d">Project-only: stays inside the project</text>
+    <text x="64" y="344" font-size="14" fill="#565c66">Pick project-only for client work</text>
+  </g>
+  <g>
+    <rect x="368" y="242" width="308" height="114" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+    <text x="388" y="274" font-size="17" font-weight="700" fill="#16181d">Chats</text>
+    <text x="388" y="300" font-size="14" fill="#16181d">Only work for this job</text>
+    <text x="388" y="322" font-size="14" fill="#565c66">Move in chats you will continue</text>
+    <text x="388" y="344" font-size="14" fill="#565c66">Archive finished ones</text>
+  </g>
+</svg>
