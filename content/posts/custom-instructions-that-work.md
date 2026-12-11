@@ -191,4 +191,4 @@ three parts once that block is changing the output.
 
 ---
 
-*Related: [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/) and [how to build a prompt library you will still use](/prompt-library-that-gets-used/).*
+*Related: [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/), [what to put in Claude project knowledge](/claude-projects-knowledge/), and [how to build a prompt library you will still use](/prompt-library-that-gets-used/).*
