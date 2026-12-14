@@ -9,7 +9,7 @@ unsupportable from official sources, mark it `skipped: <reason>` and take the ne
 |---|---|---|---|---|---|
 | 1 | How to Use ChatGPT Projects to Keep Work Separate | chatgpt-projects-guide | chatgpt projects | AI Tools | published 2026-12-11 |
 | 2 | Claude Projects: What to Put in Project Knowledge | claude-projects-knowledge | claude projects | AI Tools | published 2026-12-11 |
-| 3 | ChatGPT Memory: What It Saves and How to Control It | chatgpt-memory-settings | chatgpt memory | AI Tools | todo |
+| 3 | ChatGPT Memory: What It Saves and How to Control It | chatgpt-memory-settings | chatgpt memory | AI Tools | published 2026-12-14 |
 | 4 | Turn Meeting Notes into Action Items with AI | meeting-notes-action-items | ai meeting notes | Workflow | todo |
 | 5 | A Prompt Template for Summarizing Long PDFs | summarize-long-pdf-prompt | summarize pdf ai | AI Tools | todo |
 | 6 | Use AI to Clean Up Messy Spreadsheet Data | ai-clean-spreadsheet-data | clean data with ai | Workflow | todo |

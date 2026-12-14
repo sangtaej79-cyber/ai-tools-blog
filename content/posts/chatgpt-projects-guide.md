@@ -43,8 +43,7 @@ A project in ChatGPT is a container for related chats. Inside it you can keep:
 ![Diagram of a ChatGPT project with four parts: instructions, files, memory setting, and chats](/images/posts/chatgpt-project-structure.svg "What goes inside a project, and what each part is for")
 
 It is not a separate assistant and it does not run on its own. It is closer to a
-folder that also carries a standing brief. The value comes from deciding what goes
-in each part, which is what the rest of this guide is about.
+folder that also carries a standing brief.
 
 Plan details change often. At the time of writing, OpenAI's help article "Projects in
 ChatGPT" lists Projects on all ChatGPT plans, including Free, on web and mobile, with
@@ -92,7 +91,7 @@ If you have not set up your general instructions yet, read
 first. The same rule applies here: write what the assistant must do, not what you
 like.
 
-Keep project instructions short. They apply to every chat in the project, so
+Keep them short. They apply to every chat in the project, so
 every line should earn its place. A structure that holds up:
 
 ```text
@@ -164,6 +163,9 @@ another job should not appear, which is the whole point of keeping work separate
 Decide on the mode when you create the project, before chats pile up in it. The
 memory option is part of the project's settings. Shared projects always use
 project-only memory.
+
+To review or clean up saved memories, see
+[how to control ChatGPT memory](/chatgpt-memory-settings/).
 
 If keeping information separate is a legal or contractual requirement for you, do
 not rely on the memory setting alone. Check your plan's data controls and your
