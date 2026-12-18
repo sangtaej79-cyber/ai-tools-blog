@@ -20,6 +20,15 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
   (the check script fails on them). If something cannot be confirmed, cut it.
 - Use "at the time of writing" for anything that changes, and name the official
   page the reader should check.
+- **Latest state only (owner's rule, 2026-12-18).** Write against the product as it is
+  on the publish day, not as you remember it. Before writing, open the current official
+  help pages for every menu path, feature name, plan, and limit in the post. Menus get
+  renamed often (example: Claude's account instructions are now under
+  Settings > Your Claude > Instructions, while older guides show another path). If a feature was renamed,
+  retired, or changed, write about the current version; if the topic no longer makes
+  sense, mark it `skipped: <reason>` in the queue.
+- Link the official page you used for each product fact (at least one link per post),
+  and add one line near the top: `*Checked against official docs: <Month YYYY>.*`
 
 ## 3. Structure
 - Frontmatter matches the spec: title, description (120-160 chars), date, slug,

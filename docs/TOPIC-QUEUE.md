@@ -1,5 +1,8 @@
 # Topic queue
 
+Every topic is written against the latest product state on the publish day: see
+"Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
+
 Posts are written in this order, one per scheduled run. Take the first row whose
 status is `todo`, write it to `content/posts/<slug>.md`, and change its status to
 `published YYYY-MM-DD` in the same commit. If a topic turns out to be outdated or
