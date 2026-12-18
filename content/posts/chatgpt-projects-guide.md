@@ -45,8 +45,8 @@ A project in ChatGPT is a container for related chats. Inside it you can keep:
 It is not a separate assistant and it does not run on its own. It is closer to a
 folder that also carries a standing brief.
 
-Plan details change often. At the time of writing, OpenAI's help article "Projects in
-ChatGPT" lists Projects on all ChatGPT plans, including Free, on web and mobile, with
+Plan details change often. At the time of writing, OpenAI's help article ["Projects in
+ChatGPT"](https://help.openai.com/en/articles/10169521) lists Projects on all ChatGPT plans, including Free, on web and mobile, with
 the number of files per project depending on your plan. Check that article for the
 current limits before you plan around them.
 
@@ -140,7 +140,7 @@ Good candidates:
 - Two or three examples of finished work you were happy with
 - A brief or scope document that rarely changes
 - Your own reusable prompts for this job (the filing approach in
-  [Build a Prompt Library You Will Still Use in Six Months](/prompt-library-that-gets-used/)
+  [how to build a prompt library that lasts](/prompt-library-that-gets-used/)
   works well here)
 
 When a file is replaced by a newer version, delete the old one from the project.
@@ -221,9 +221,8 @@ cannot be moved into a project.
 
 ### Do Projects work on the free plan and on my phone?
 
-OpenAI's help article lists Projects on all plans, including Free, on web and mobile.
-Limits such as the number of files per project differ by plan, so check the current
-article if you rely on a specific number.
+Yes, on all plans, including Free, on web and mobile. File limits differ by plan,
+so check the help article linked above for current numbers.
 
 ## What to do next
 

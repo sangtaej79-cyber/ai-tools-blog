@@ -1,5 +1,5 @@
 ---
-title: "How to Write Custom Instructions That Actually Change the Output"
+title: "Custom Instructions for ChatGPT and Claude That Actually Work"
 description: "Most custom instruction boxes get filled once and ignored. A four-part structure (role, context, format, boundaries) makes the assistant follow them."
 date: 2026-12-10
 slug: "custom-instructions-that-work"
@@ -33,10 +33,15 @@ itself, not in the settings.
 
 ### Where to find the box
 
-In most assistants the field lives under **Settings → Personalization**,
-**Custom instructions**, or a profile menu. Some tools call it a "system prompt" or
-"project instructions". The wording differs, but the idea is the same: text that
-applies to every conversation you start.
+The field has a different name in each assistant. At the time of writing:
+
+| Assistant | Where the box is | Official guide |
+| --- | --- | --- |
+| ChatGPT | **Settings → Personalization**, with customization switched on, then the **Custom instructions** field | [OpenAI help](https://help.openai.com/en/articles/8096356) |
+| Claude | **Settings → Your Claude → Instructions** (older layouts show it under **Account** as "Instructions for Claude") | [Claude help](https://support.claude.com/en/articles/10185728) |
+
+Some tools call it a "system prompt" or "project instructions". The wording differs,
+but the idea is the same: text that applies to every conversation you start.
 
 If a tool only supports per-project instructions, create one project per recurring
 job and keep each set of instructions short.

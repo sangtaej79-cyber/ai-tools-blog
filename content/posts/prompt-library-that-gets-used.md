@@ -1,9 +1,9 @@
 ---
-title: "Build a Prompt Library You Will Still Use in Six Months"
+title: "Build a Prompt Library for ChatGPT and Claude That Lasts"
 description: "A prompt library fails for one reason: it is easier to rewrite a prompt than to find one. Fix the filing system first, then the prompts."
 date: 2026-12-05
 slug: "prompt-library-that-gets-used"
-tags: ["prompting", "workflow", "productivity"]
+tags: ["prompting", "chatgpt", "claude", "workflow"]
 categories: ["Workflow"]
 draft: false
 ---
@@ -63,6 +63,12 @@ Last changed: 2026-12-05
 
 That is the whole system. It takes ninety seconds per prompt and it is the
 difference between a library and an archive.
+
+The `Output` line does more work than it looks. Anthropic's [prompt engineering
+overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
+says that before you tune a prompt, you need a clear definition of success and a way
+to test against it. The `Output` line is that definition in one sentence. When a
+result misses it, fix the prompt and update `Last changed`.
 
 ## Keep the prompt itself in one block
 

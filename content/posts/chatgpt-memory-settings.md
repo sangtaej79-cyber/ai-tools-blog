@@ -30,7 +30,7 @@ and a simple routine for keeping it useful instead of surprising.
 
 ## The parts of ChatGPT memory
 
-Memory is not one thing. OpenAI's help article on memory describes several layers that work together. The exact
+Memory is not one thing. OpenAI's [help article on memory](https://help.openai.com/en/articles/8590148) describes several layers that work together. The exact
 labels you see depend on your plan, region, and whether your account has the newer
 memory experience.
 
