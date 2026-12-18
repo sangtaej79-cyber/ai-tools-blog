@@ -13,7 +13,7 @@ unsupportable from official sources, mark it `skipped: <reason>` and take the ne
 | 1 | How to Use ChatGPT Projects to Keep Work Separate | chatgpt-projects-guide | chatgpt projects | AI Tools | published 2026-12-11 |
 | 2 | Claude Projects: What to Put in Project Knowledge | claude-projects-knowledge | claude projects | AI Tools | published 2026-12-11 |
 | 3 | ChatGPT Memory: What It Saves and How to Control It | chatgpt-memory-settings | chatgpt memory | AI Tools | published 2026-12-14 |
-| 4 | ChatGPT Projects vs Claude Projects: Which to Use for Ongoing Work | chatgpt-projects-vs-claude-projects | chatgpt projects vs claude projects | AI Tools | todo |
+| 4 | ChatGPT Projects vs Claude Projects: Which to Use for Ongoing Work | chatgpt-projects-vs-claude-projects | chatgpt projects vs claude projects | AI Tools | published 2026-12-18 |
 | 5 | Turn Meeting Notes into Action Items with AI | meeting-notes-action-items | ai meeting notes | Workflow | todo |
 | 6 | Why ChatGPT Ignores Your Custom Instructions (and How to Fix It) | chatgpt-ignoring-custom-instructions | chatgpt ignoring custom instructions | AI Tools | todo |
 | 7 | ChatGPT vs Claude vs Gemini for Long Documents | chatgpt-claude-gemini-long-documents | best ai long documents | AI Tools | todo |

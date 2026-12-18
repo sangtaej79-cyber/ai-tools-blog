@@ -171,6 +171,8 @@ it:
 
 If you also use ChatGPT, the same habits apply to its version of this feature; see
 [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/).
+To decide which tool suits a given job, see
+[ChatGPT Projects vs Claude Projects](/chatgpt-projects-vs-claude-projects/).
 And if the same prompts keep coming up across projects, store them once in a
 [prompt library you will still use](/prompt-library-that-gets-used/) instead of
 copying them into every knowledge base.
