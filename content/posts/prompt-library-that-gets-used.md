@@ -179,4 +179,4 @@ time instead of rewriting it.
 
 ---
 
-*Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/) and [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/).*
+*Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/), [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/), and [a prompt that turns meeting notes into action items](/meeting-notes-action-items/).*
