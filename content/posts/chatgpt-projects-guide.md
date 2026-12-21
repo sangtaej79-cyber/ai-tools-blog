@@ -76,9 +76,8 @@ On the web, look for the **Projects** section in the left sidebar and choose
 Once the project exists, open the **•••** menu next to its name and choose
 **Project settings** to add instructions. Files can be added from the project page.
 
-On mobile the steps are similar but the menus sit in different places, and they have
-moved between app versions. If you cannot find Projects in the app, set the project
-up on the web first; it will appear on your phone afterwards.
+On mobile the menus sit in different places and have moved between app versions.
+If you cannot find Projects in the app, set the project up on the web first.
 
 ## Write project instructions as a brief, not a biography
 
@@ -91,8 +90,7 @@ If you have not set up your general instructions yet, read
 first. The same rule applies here: write what the assistant must do, not what you
 like.
 
-Keep them short. They apply to every chat in the project, so
-every line should earn its place. A structure that holds up:
+Keep them short, because every line applies to every chat. A structure that holds up:
 
 ```text
 This project: [one sentence on what the work is and who it is for]
@@ -229,3 +227,6 @@ so check the help article linked above for current numbers.
 Pick the one job you return to most often in ChatGPT and make a project for it
 today. Write the instruction block above in under ten lines, add only the files you
 reuse, and run one real task in it before you build a second project.
+
+**Next:** if you also use Claude, see
+[ChatGPT Projects vs Claude Projects](/chatgpt-projects-vs-claude-projects/).

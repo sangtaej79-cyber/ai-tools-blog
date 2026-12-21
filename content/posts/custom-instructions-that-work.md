@@ -59,6 +59,8 @@ format rule sensibly.
 | Format | What should the output look like? | Default length, structure, and what to avoid |
 | Boundaries | What must never happen? | Claims to avoid, tone to skip, topics to flag |
 
+![Four stacked blocks in order: role, context, format, and boundaries, each with the question it answers](/images/posts/custom-instructions-four-parts.svg "The four blocks, in the order the assistant needs them")
+
 Keep the whole thing short; roughly 250 words is a sensible ceiling. Long
 instruction blocks are harder to follow consistently, and when a rule gets skipped
 you cannot easily tell which one.
@@ -163,7 +165,9 @@ the format block as things to do.
 ## Keep one copy outside the settings box
 
 Paste your instructions into a plain text file as well, with a date at the top. Then,
-when you change a line, you still have the version that worked. Settings boxes do not
+when you change a line, you still have the version that worked.
+
+Settings boxes do not
 keep a history, and after three edits most people cannot remember what they changed or
 why. The same filing habit is covered in more detail in the guide to
 [building a prompt library you will still use](/prompt-library-that-gets-used/).
@@ -196,4 +200,4 @@ three parts once that block is changing the output.
 
 ---
 
-*Related: [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/), [what to put in Claude project knowledge](/claude-projects-knowledge/), and [how to build a prompt library you will still use](/prompt-library-that-gets-used/).*
+*Related: [ChatGPT Projects vs Claude Projects: which to use](/chatgpt-projects-vs-claude-projects/), [what to put in Claude project knowledge](/claude-projects-knowledge/), and [a prompt that turns meeting notes into action items](/meeting-notes-action-items/).*

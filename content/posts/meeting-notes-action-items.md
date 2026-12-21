@@ -79,7 +79,9 @@ The structure follows the vendors' own advice. Anthropic's [prompting best
 practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags)
 recommend putting long documents near the top of the prompt, above the instructions,
 and wrapping inputs in XML tags so the model can tell your notes apart from your
-request. The same page suggests asking for relevant quotes from a document before the
+request.
+
+The same page suggests asking for relevant quotes from a document before the
 model works on it, which is what the "Source quote" column does.
 
 | Prompt part | What it prevents |
@@ -97,6 +99,8 @@ Who is taking them?"
 
 ## The three-step routine
 
+![Five-step flow from raw meeting notes to a checked action list and follow-up message](/images/posts/meeting-notes-routine.svg "The routine: paste, run, read the gaps, check each row, send")
+
 ### Step 1: Get the raw text in one place
 
 Use whatever you already have: typed notes, a transcript from your video call tool,
@@ -105,11 +109,13 @@ cleaning them by hand is the work you are trying to skip.
 
 If you use the ChatGPT desktop app on a Mac, OpenAI's [ChatGPT Record help
 page](https://help.openai.com/en/articles/11487532-chatgpt-record) describes a
-built-in way to record a meeting and get a transcript and summary in a canvas. At the
-time of writing it is limited to certain paid plans and to two hours per session, and
+built-in way to record a meeting and get a transcript and summary in a canvas.
+
+At the time of writing it is limited to certain paid plans and to two hours per session, and
 OpenAI says you are responsible for getting consent before recording other people.
-Check that page for the current plans and limits before you rely on it. The prompt
-above still works on its transcript, and gives you a stricter list than the default
+Check that page for the current plans and limits before you rely on it.
+
+The prompt above still works on its transcript, and gives you a stricter list than the default
 summary.
 
 ### Step 2: Run the prompt and read the gaps first
@@ -171,7 +177,9 @@ system in [how to build a prompt library that lasts](/prompt-library-that-gets-u
 
 If you run the same meeting every week, a project is a better home. Put the prompt
 in the project instructions and keep past action item tables as files, so the
-assistant can compare this week with last week. The guides on [using ChatGPT Projects
+assistant can compare this week with last week.
+
+The guides on [using ChatGPT Projects
 to keep work separate](/chatgpt-projects-guide/) and on [what to put in Claude
 project knowledge](/claude-projects-knowledge/) show how to set that up in each tool.
 
@@ -189,3 +197,6 @@ future answers.
 After your next meeting, paste the raw notes into the prompt above and read the
 "Needs an owner" list before anything else. Send one message that asks who is taking
 those items, then save the prompt as a file so it is ready for the meeting after that.
+
+**Next:** to make every answer follow your preferred format without pasting rules
+each time, set up [custom instructions that actually work](/custom-instructions-that-work/).

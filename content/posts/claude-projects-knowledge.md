@@ -42,6 +42,8 @@ context with each other. If something matters in more than one chat, it has to l
 in the knowledge base or the project instructions. A decision you made in last week's
 chat will not carry over on its own.
 
+![Diagram of what a new chat in a Claude project starts with: project instructions and project knowledge, but not decisions from earlier chats](/images/posts/claude-project-new-chat-context.svg "A new chat sees the instructions and the files, not your earlier chats")
+
 ### Where to find it
 
 Open **Projects** from the left sidebar, then **+ New Project**. The knowledge base
@@ -118,7 +120,9 @@ rather than adding a note saying it is out of date.
 On paid plans, when project knowledge gets close to the model's context limit, Claude
 switches on its own to a retrieval mode (RAG, short for retrieval augmented
 generation). Instead of reading everything at once, it searches the files and pulls
-in the parts that look relevant. Anthropic says this happens automatically, shows a
+in the parts that look relevant.
+
+Anthropic says this happens automatically, shows a
 visual indicator when it is on, and can expand a project's capacity by up to ten
 times.
 
@@ -171,6 +175,7 @@ it:
 
 If you also use ChatGPT, the same habits apply to its version of this feature; see
 [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/).
+
 To decide which tool suits a given job, see
 [ChatGPT Projects vs Claude Projects](/chatgpt-projects-vs-claude-projects/).
 And if the same prompts keep coming up across projects, store them once in a
@@ -183,3 +188,7 @@ Open the Claude project you use most, or create one for your most frequent job, 
 add a single `00-project-overview.txt` file with the goal, the audience, and a list
 of the files you plan to keep. Then delete one file from the knowledge base that you
 have not needed in the last month.
+
+**Next:** if the job you picked is a recurring meeting, the prompt in
+[turn meeting notes into action items](/meeting-notes-action-items/) makes a good
+first file for that project.

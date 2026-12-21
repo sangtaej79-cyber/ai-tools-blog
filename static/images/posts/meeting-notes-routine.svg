@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 742" width="600" height="742" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">From raw meeting notes to a checked action list</title>
+  <desc id="d">Five steps: paste raw notes, run the action items prompt, read the Needs an owner and Open questions lists first, check each row against its source quote, then send a follow-up built from the checked table.</desc>
+  <rect width="600" height="742" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="722" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d" text-anchor="start">From messy notes to a list you can send</text>
+  <text x="34" y="82" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Each row stays traceable to the notes</text>
+  <rect x="34" y="112" width="532" height="92" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <circle cx="68" cy="158.0" r="17" fill="#16181d"/>
+  <text x="68" y="164.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="100" y="144" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Paste the raw notes</text>
+  <text x="100" y="170" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Typed notes or a transcript, untidied</text>
+  <line x1="300.0" y1="206" x2="300.0" y2="228" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 226 L300.0 236 L307.0 226 Z" fill="#565c66"/>
+  <rect x="34" y="238" width="532" height="92" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <circle cx="68" cy="284.0" r="17" fill="#16181d"/>
+  <text x="68" y="290.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="100" y="270" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Run the action items prompt</text>
+  <text x="100" y="296" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Table: Task | Owner | Due | Source quote</text>
+  <line x1="300.0" y1="332" x2="300.0" y2="354" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 352 L300.0 362 L307.0 352 Z" fill="#565c66"/>
+  <rect x="34" y="364" width="532" height="92" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <circle cx="68" cy="410.0" r="17" fill="#2456d6"/>
+  <text x="68" y="416.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="100" y="396" font-size="19" font-weight="700" fill="#2456d6" text-anchor="start">Read the gaps first</text>
+  <text x="100" y="422" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">&quot;Needs an owner&quot; and &quot;Open questions&quot;</text>
+  <text x="100" y="444" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">These decide your follow-up message</text>
+  <line x1="300.0" y1="458" x2="300.0" y2="480" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 478 L300.0 488 L307.0 478 Z" fill="#565c66"/>
+  <rect x="34" y="490" width="532" height="92" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <circle cx="68" cy="536.0" r="17" fill="#2456d6"/>
+  <text x="68" y="542.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="100" y="522" font-size="19" font-weight="700" fill="#2456d6" text-anchor="start">Check each row against its quote</text>
+  <text x="100" y="548" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Does the quote actually say that?</text>
+  <text x="100" y="570" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Delete or edit rows that overstate</text>
+  <line x1="300.0" y1="584" x2="300.0" y2="606" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 604 L300.0 614 L307.0 604 Z" fill="#565c66"/>
+  <rect x="34" y="616" width="532" height="92" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <circle cx="68" cy="662.0" r="17" fill="#16181d"/>
+  <text x="68" y="668.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="100" y="648" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Send the follow-up</text>
+  <text x="100" y="674" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Built from the checked table only</text>
+  <text x="100" y="696" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Ask who takes the unowned items</text>
+</svg>
