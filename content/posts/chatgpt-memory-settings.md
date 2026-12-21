@@ -98,6 +98,8 @@ This is where most surprises come from, because each layer is deleted separately
 - **Telling ChatGPT not to use something** in a chat changes its behavior, but
   OpenAI notes that it does not delete the source.
 
+![Diagram showing that deleting a chat, deleting a saved memory, and turning memory off each remove only one layer](/images/posts/chatgpt-memory-delete-layers.svg "What each kind of delete actually removes")
+
 OpenAI also says it may keep logs of deleted saved memories for up to 30 days. If you
 need something fully removed, delete the saved memory, the chat, and any Library file
 or connected app that holds it.
@@ -169,7 +171,9 @@ time are fine in memory.
 
 Rules in custom instructions are visible and stable. You wrote them, and you can see
 all of them at once. Memory is a better place for facts that change, because it can
-update as you mention new ones. If a rule keeps getting forgotten, moving it from
+update as you mention new ones.
+
+If a rule keeps getting forgotten, moving it from
 memory to custom instructions is usually the fix. [How to write custom instructions
 that actually change the output](/custom-instructions-that-work/) has a structure for
 writing those rules.
@@ -195,3 +199,6 @@ turn that off there.
 Open **Settings > Personalization > Memory** now, read what is there, and delete one
 item that is out of date. Then run the "List what you remember about me" prompt above
 and fix anything it gets wrong.
+
+**Next:** if you use projects, see how memory works differently in
+[ChatGPT Projects vs Claude Projects](/chatgpt-projects-vs-claude-projects/).

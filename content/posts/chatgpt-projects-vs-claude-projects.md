@@ -10,7 +10,9 @@ draft: false
 
 You have a job that keeps coming back: a client newsletter, a research report, a
 course you are building. Both ChatGPT and Claude offer a "Projects" feature for
-exactly this, and on paper they sound the same. In practice they differ in how they
+exactly this, and on paper they sound the same.
+
+In practice they differ in how they
 carry context between chats, how much material they can hold, and who you can share
 them with. Those differences decide which one fits your work.
 
@@ -72,16 +74,22 @@ This is the difference you will feel most often.
 
 In ChatGPT, a project uses either **default memory** or **project-only memory**. With
 default memory, your saved memories are used and chats can draw on other
-conversations in the same project. With project-only memory, your saved memories are
+conversations in the same project.
+
+With project-only memory, your saved memories are
 not used and chats cannot reference conversations outside the project. You can pick
 the setting when you create the project and change it later, except in shared
 projects, which always use project-only memory.
 
 In a classic Claude project, Anthropic says context is not shared across chats unless
-you add it to the knowledge base. Memory adds a layer on top of that: each project has
+you add it to the knowledge base.
+
+Memory adds a layer on top of that: each project has
 its own memory, which Claude uses alongside your memory from chats outside projects,
 but not memory from other projects. On paid plans, Claude can also search past chats,
 and inside a project that search stays within the project.
+
+![Side-by-side diagram of what a new chat can see in ChatGPT Projects and in classic Claude Projects](/images/posts/projects-context-chatgpt-vs-claude.svg "How context reaches a new chat in each tool")
 
 The practical result: in Claude, anything that must survive across chats belongs in
 the knowledge base or the instructions. A short overview file with decisions and
@@ -97,7 +105,9 @@ Claude's knowledge base works differently on paid plans. When project knowledge 
 close to the context limit, Claude switches to retrieval (RAG, short for retrieval
 augmented generation: it searches your files and pulls in the relevant parts instead
 of reading everything). Anthropic says this can expand a project's capacity by up to
-ten times. If your job leans on long manuals, transcripts, or a large codebase,
+ten times.
+
+If your job leans on long manuals, transcripts, or a large codebase,
 this matters more than any other row in the table.
 
 ### Sharing with other people
@@ -174,3 +184,6 @@ applies here too.
 Write down your one ongoing job and check it against the "Which one to use" table.
 Then create a single project in the tool that fits, set its memory to stay separate
 if the work is for a client, and paste in the instruction block above.
+
+**Next:** for a first task to run in your new project, try the prompt in
+[turn meeting notes into action items](/meeting-notes-action-items/).

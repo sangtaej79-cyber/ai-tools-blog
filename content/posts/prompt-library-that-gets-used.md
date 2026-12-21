@@ -104,6 +104,8 @@ important gets left at a placeholder.
 Keep it to three placeholders or fewer. A prompt with eight blanks is a form, and
 people skip forms.
 
+![Diagram of one prompt file: a verb-object file name, a five-line header, and the prompt in one code block](/images/posts/prompt-library-file-anatomy.svg "One file, three parts: name, header, prompt")
+
 ## Where to keep the files
 
 The structure above works in any tool that stores plain text and searches file
@@ -179,4 +181,4 @@ time instead of rewriting it.
 
 ---
 
-*Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/), [how to use ChatGPT Projects to keep your work separate](/chatgpt-projects-guide/), and [a prompt that turns meeting notes into action items](/meeting-notes-action-items/).*
+*Related: [how to write custom instructions that actually change the output](/custom-instructions-that-work/), [ChatGPT Projects vs Claude Projects: which to use](/chatgpt-projects-vs-claude-projects/), and [a prompt that turns meeting notes into action items](/meeting-notes-action-items/).*

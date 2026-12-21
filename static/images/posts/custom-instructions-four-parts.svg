@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 616" width="600" height="616" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The four-part structure for custom instructions</title>
+  <desc id="d">Four blocks in a fixed order: Role answers who the output is for, Context gives stable background, Format sets length and structure, Boundaries lists what must never happen. Keep the whole block under about 250 words.</desc>
+  <rect width="600" height="616" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="596" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d" text-anchor="start">Four blocks, always in this order</text>
+  <text x="34" y="82" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Keep the whole thing under about 250 words</text>
+  <rect x="34" y="112" width="532" height="92" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <circle cx="68" cy="158.0" r="17" fill="#16181d"/>
+  <text x="68" y="164.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="100" y="144" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Role</text>
+  <text x="100" y="170" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Who am I talking to?</text>
+  <text x="100" y="192" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">&quot;A senior account manager writing to clients&quot;</text>
+  <line x1="300.0" y1="206" x2="300.0" y2="228" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 226 L300.0 236 L307.0 226 Z" fill="#565c66"/>
+  <rect x="34" y="238" width="532" height="92" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <circle cx="68" cy="284.0" r="17" fill="#16181d"/>
+  <text x="68" y="290.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="100" y="270" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Context</text>
+  <text x="100" y="296" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">What do you already know?</text>
+  <text x="100" y="318" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Product, internal terms, my skill level</text>
+  <line x1="300.0" y1="332" x2="300.0" y2="354" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 352 L300.0 362 L307.0 352 Z" fill="#565c66"/>
+  <rect x="34" y="364" width="532" height="92" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <circle cx="68" cy="410.0" r="17" fill="#2456d6"/>
+  <text x="68" y="416.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="100" y="396" font-size="19" font-weight="700" fill="#2456d6" text-anchor="start">Format</text>
+  <text x="100" y="422" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">What should the output look like?</text>
+  <text x="100" y="444" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">&quot;One paragraph under 120 words, one ask&quot;</text>
+  <line x1="300.0" y1="458" x2="300.0" y2="480" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293.0 478 L300.0 488 L307.0 478 Z" fill="#565c66"/>
+  <rect x="34" y="490" width="532" height="92" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <circle cx="68" cy="536.0" r="17" fill="#16181d"/>
+  <text x="68" y="542.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="100" y="522" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Boundaries</text>
+  <text x="100" y="548" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">What must never happen?</text>
+  <text x="100" y="570" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">&quot;Never promise results or dates I did not give&quot;</text>
+</svg>

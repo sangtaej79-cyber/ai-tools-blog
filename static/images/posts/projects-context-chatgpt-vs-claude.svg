@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" width="720" height="516" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How context carries between chats in ChatGPT Projects and Claude Projects</title>
+  <desc id="d">ChatGPT Projects: default memory uses saved memories and can draw on other chats in the project; project-only memory uses neither outside source; shared projects always use project-only memory. Claude classic projects: instructions and knowledge base are seen in every chat, earlier chats are not shared unless brought in by memory or chat search, and each project has its own memory but never memory from other projects.</desc>
+  <rect width="720" height="516" fill="#ffffff"/>
+  <rect x="10" y="10" width="700" height="496" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d" text-anchor="start">What a new chat can see inside a project</text>
+  <text x="34" y="82" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Same idea, different rules for carrying context</text>
+  <text x="34" y="124" font-size="19" font-weight="700" fill="#2456d6" text-anchor="start">ChatGPT Projects</text>
+  <rect x="34" y="140" width="310" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <text x="52" y="170" font-size="17" font-weight="700" fill="#16181d" text-anchor="start">Default memory</text>
+  <text x="52" y="196" font-size="15" font-weight="400" fill="#16181d" text-anchor="start">Uses your saved memories</text>
+  <text x="52" y="220" font-size="15" font-weight="400" fill="#565c66" text-anchor="start">Can draw on other chats in the project</text>
+  <rect x="34" y="258" width="310" height="104" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="52" y="288" font-size="17" font-weight="700" fill="#16181d" text-anchor="start">Project-only memory</text>
+  <text x="52" y="314" font-size="15" font-weight="400" fill="#16181d" text-anchor="start">No saved memories from outside</text>
+  <text x="52" y="338" font-size="15" font-weight="400" fill="#565c66" text-anchor="start">No chats from outside the project</text>
+  <rect x="34" y="376" width="310" height="104" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="52" y="406" font-size="17" font-weight="700" fill="#16181d" text-anchor="start">Shared projects</text>
+  <text x="52" y="432" font-size="15" font-weight="400" fill="#16181d" text-anchor="start">Always project-only memory</text>
+  <text x="52" y="456" font-size="15" font-weight="400" fill="#565c66" text-anchor="start"></text>
+  <text x="376" y="124" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Claude Projects (classic)</text>
+  <rect x="376" y="140" width="310" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <text x="394" y="170" font-size="17" font-weight="700" fill="#16181d" text-anchor="start">Instructions + knowledge base</text>
+  <text x="394" y="196" font-size="15" font-weight="400" fill="#16181d" text-anchor="start">Seen in every chat</text>
+  <text x="394" y="220" font-size="15" font-weight="400" fill="#565c66" text-anchor="start">The reliable way to carry context</text>
+  <rect x="376" y="258" width="310" height="104" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="394" y="288" font-size="17" font-weight="700" fill="#16181d" text-anchor="start">Earlier chats</text>
+  <text x="394" y="314" font-size="15" font-weight="400" fill="#16181d" text-anchor="start">Not shared by default</text>
+  <text x="394" y="338" font-size="15" font-weight="400" fill="#565c66" text-anchor="start">Only via memory or chat search</text>
+  <rect x="376" y="376" width="310" height="104" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="394" y="406" font-size="17" font-weight="700" fill="#16181d" text-anchor="start">Project memory</text>
+  <text x="394" y="432" font-size="15" font-weight="400" fill="#16181d" text-anchor="start">Its own, plus your non-project memory</text>
+  <text x="394" y="456" font-size="15" font-weight="400" fill="#565c66" text-anchor="start">Never memory from other projects</text>
+</svg>

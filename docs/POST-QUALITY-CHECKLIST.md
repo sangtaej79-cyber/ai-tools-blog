@@ -37,12 +37,16 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
 - At least one table where options or trade-offs are compared.
 - An FAQ only when the questions are real and the answers are supported by sources.
   Do not add FAQ structured data (Google no longer shows it for most sites).
-- Ends with `## What to do next` and one concrete action.
+- Ends with `## What to do next` and one concrete action, followed by a
+  `**Next:** [related post](/slug/)` line that points to the best post to read next.
+- Split any paragraph over about 65 words.
 - 1,000-1,600 words of prose (code blocks not counted).
 
 ## 4. Visuals
-- Original diagrams only: simple SVG files in `static/images/posts/`, white
-  background, readable at 720px wide, descriptive alt text.
+- Every post gets exactly one original diagram: a simple SVG file in
+  `static/images/posts/`, white background, about 600px wide with 15-22px text so it
+  stays readable on a phone, and descriptive alt text. Use only facts from the post.
+  See the existing files there for the style.
 - No fake screenshots or UI mock-ups that look like the real product.
 
 ## 5. Links
