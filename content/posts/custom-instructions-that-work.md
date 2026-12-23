@@ -155,6 +155,9 @@ The last row matters. Most assistants treat what you type in the moment as more
 specific than the standing brief, which is usually what you want. If you keep
 overriding the same rule, that rule is the wrong default and should change.
 
+If none of these fits, [why ChatGPT ignores your custom instructions](/chatgpt-ignoring-custom-instructions/)
+walks through a one-line test and the settings that can override them.
+
 ### Write rules as positive instructions
 
 "Use plain words a new hire would understand" is easier to follow than "don't use

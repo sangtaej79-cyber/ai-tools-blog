@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 662" width="600" height="662" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How to find out why ChatGPT ignores custom instructions</title>
+  <desc id="d">Add a test line and open a new chat. If the line is missing, check whether you are in a project, an unpersonalized Temporary Chat, or a custom GPT, and that the text was saved in full. If it appears, look for a conflict with your message, style settings, or saved memories. If there is no conflict, rewrite the rule. If it only fails late in a long chat, restate the rule or start a new chat.</desc>
+  <rect width="600" height="662" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="642" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d" text-anchor="start">Find the cause before you rewrite</text>
+  <text x="34" y="82" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">One test tells you which side to check</text>
+  <rect x="34" y="106" width="532" height="88" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <text x="56" y="140" font-size="19" font-weight="700" fill="#2456d6" text-anchor="start">1. Add a test line, open a new chat</text>
+  <text x="56" y="170" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">End every reply with: [instructions on]</text>
+  <line x1="162" y1="196" x2="162" y2="241" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M155 240 L162 250 L169 240 Z" fill="#565c66"/>
+  <line x1="438" y1="196" x2="438" y2="241" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M431 240 L438 250 L445 240 Z" fill="#565c66"/>
+  <text x="176" y="228" font-size="16" font-weight="700" fill="#16181d" text-anchor="start">Line missing</text>
+  <text x="424" y="228" font-size="16" font-weight="700" fill="#16181d" text-anchor="end">Line appears</text>
+  <rect x="34" y="252" width="256" height="176" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <rect x="310" y="252" width="256" height="176" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="54" y="284" font-size="18" font-weight="700" fill="#16181d" text-anchor="start">2. Check where you are</text>
+  <text x="54" y="314" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Inside a project</text>
+  <text x="54" y="338" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Unpersonalized Temporary</text>
+  <text x="54" y="362" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Chat</text>
+  <text x="54" y="386" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Custom GPT</text>
+  <text x="54" y="410" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Text not saved in full</text>
+  <text x="330" y="284" font-size="18" font-weight="700" fill="#16181d" text-anchor="start">3. Look for a conflict</text>
+  <text x="330" y="314" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">What you typed in the chat</text>
+  <text x="330" y="338" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Style settings</text>
+  <text x="330" y="362" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Saved memories</text>
+  <line x1="438" y1="430" x2="438" y2="457" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M431 456 L438 466 L445 456 Z" fill="#565c66"/>
+  <rect x="34" y="468" width="532" height="72" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="56" y="498" font-size="18" font-weight="700" fill="#16181d" text-anchor="start">4. No conflict? Rewrite the rule</text>
+  <text x="56" y="523" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Make it specific enough to check</text>
+  <rect x="34" y="556" width="532" height="72" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="56" y="586" font-size="18" font-weight="700" fill="#16181d" text-anchor="start">5. Only fails late in a long chat?</text>
+  <text x="56" y="611" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Restate the rule or start a new chat</text>
+</svg>
