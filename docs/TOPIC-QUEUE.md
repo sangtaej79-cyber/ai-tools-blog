@@ -1,12 +1,29 @@
-# Topic queue
+# Topic log and fallback ideas
 
-Every topic is written against the latest product state on the publish day: see
-"Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
+Topics are not decided in advance (owner's rule, 2026-12-24). Each scheduled run
+researches the latest changes and reader questions right before writing, then picks
+one topic. This file records what was chosen and keeps spare ideas.
 
-Posts are written in this order, one per scheduled run. Take the first row whose
-status is `todo`, write it to `content/posts/<slug>.md`, and change its status to
-`published YYYY-MM-DD` in the same commit. If a topic turns out to be outdated or
-unsupportable from official sources, mark it `skipped: <reason>` and take the next.
+## How a run picks its topic
+1. Read about the last 30 days of official changes:
+   [OpenAI](https://openai.com/products/release-notes/),
+   [Claude](https://claude.com/changelog),
+   [Gemini](https://gemini.google/release-notes/). Check the newest entry's date,
+   because fetched copies can be months old.
+2. Search for what people are asking now: how-to questions, fixes, comparisons.
+3. List 3-5 candidates. Each must be a practical guide (not a news roundup), answer one
+   query no existing post covers, be supported by official pages, and still be useful
+   in about 6 months.
+4. Pick the strongest current reader need. If candidates are close, prefer the tool
+   with the fewest posts on the site.
+5. If nothing passes, use the most relevant `todo` row below.
+
+Log the choice here in the same commit as the post: add a row, or update the existing
+one, with `published YYYY-MM-DD (why now: <reason, source URL>)`. `todo` rows are ideas,
+not an order. If an idea is outdated or unsupportable, mark it `skipped: <reason>`.
+Every post follows "Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
+
+## Log and ideas
 
 | # | Title (working) | Slug | Keyword | Category | Status |
 |---|---|---|---|---|---|
@@ -32,10 +49,3 @@ unsupportable from official sources, mark it `skipped: <reason>` and take the ne
 | 20 | A Weekly Review Routine Using an AI Assistant | ai-weekly-review-routine | ai weekly review | Workflow | todo |
 | 21 | Get Useful Feedback on Your Writing from AI | ai-writing-feedback-prompt | ai writing feedback | Workflow | todo |
 | 22 | Turn a Rough Outline into a First Draft with AI | outline-to-draft-ai | ai first draft | Workflow | todo |
-
-Rows 4-16 put search-intent topics (comparisons, "how to fix", "how to export") ahead of
-general workflow topics, because those match what people type into Google. The old
-custom GPTs topic was dropped.
-
-When all rows are done, propose 5 new non-duplicate topics in the same style, add
-them as `todo`, and continue.

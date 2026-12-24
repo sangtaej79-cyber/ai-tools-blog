@@ -5,6 +5,8 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
 `hugo --gc --minify` at the end; both must finish without errors.
 
 ## 1. Topic and search intent
+- Choose the topic from fresh research right before writing, following the steps in
+  docs/TOPIC-QUEUE.md. Its `todo` rows are fallback ideas, not an order.
 - Check `content/posts/` first: no second post on the same query.
 - Write down the one query the post answers (e.g. "how to use chatgpt projects").
 - Answer that query in the first screen: a 1-paragraph problem, then a short
