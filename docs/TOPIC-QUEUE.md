@@ -14,9 +14,13 @@ one topic. This file records what was chosen and keeps spare ideas.
 3. List 3-5 candidates. Each must be a practical guide (not a news roundup), answer one
    query no existing post covers, be supported by official pages, and still be useful
    in about 6 months.
-4. Pick the strongest current reader need. If candidates are close, prefer the tool
-   with the fewest posts on the site.
-5. If nothing passes, use the most relevant `todo` row below.
+4. Keep Gemini-focused posts the smallest share (owner's rule, 2026-12-24). Count posts
+   by main focus: ChatGPT, Claude, Gemini, tool-neutral (including comparisons). A Gemini
+   topic is allowed only if the Gemini count stays lower than each of the other three
+   after adding it, and only if it is clearly stronger than every other candidate.
+5. Pick the strongest current reader need. If candidates are close, prefer whichever of
+   ChatGPT, Claude or tool-neutral has the fewest posts.
+6. If nothing passes, use the most relevant `todo` row below that passes step 4.
 
 Log the choice here in the same commit as the post: add a row, or update the existing
 one, with `published YYYY-MM-DD (why now: <reason, source URL>)`. `todo` rows are ideas,
@@ -34,13 +38,13 @@ Every post follows "Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
 | 5 | Turn Meeting Notes into Action Items with AI | meeting-notes-action-items | ai meeting notes | Workflow | published 2026-12-19 |
 | 6 | Why ChatGPT Ignores Your Custom Instructions (and How to Fix It) | chatgpt-ignoring-custom-instructions | chatgpt ignoring custom instructions | AI Tools | published 2026-12-23 |
 | 7 | ChatGPT vs Claude vs Gemini for Long Documents | chatgpt-claude-gemini-long-documents | best ai long documents | AI Tools | todo |
-| 8 | Gemini Gems Are Now Skills: How to Find and Rebuild Yours | gemini-gems-to-skills | gemini gems to skills | AI Tools | todo |
+| 8 | Gemini Gems Are Now Skills: How to Find and Rebuild Yours | gemini-gems-to-skills | gemini gems to skills | AI Tools | todo (low priority: Gemini limit) |
 | 9 | A Prompt Template for Summarizing Long PDFs | summarize-long-pdf-prompt | summarize pdf ai | AI Tools | todo |
 | 10 | How to Export Your ChatGPT Chat History and Data | export-chatgpt-chat-history | export chatgpt chat history | AI Tools | todo |
-| 11 | How to Delete Your Gemini History and Control What Google Keeps | delete-gemini-history | delete gemini history | AI Tools | todo |
+| 11 | How to Delete Your Gemini History and Control What Google Keeps | delete-gemini-history | delete gemini history | AI Tools | todo (low priority: Gemini limit) |
 | 12 | How to Stop AI from Making Things Up | reduce-ai-hallucinations | ai hallucinations | AI Tools | todo |
 | 13 | Claude Usage Limits: What "Limit Reached" Means and How to Plan Around It | claude-usage-limits | claude usage limit | AI Tools | todo |
-| 14 | How to Schedule Recurring Prompts in Gemini | gemini-scheduled-prompts | gemini scheduled actions | AI Tools | todo |
+| 14 | How to Schedule Recurring Prompts in Gemini | gemini-scheduled-prompts | gemini scheduled actions | AI Tools | todo (low priority: Gemini limit) |
 | 15 | Use AI to Clean Up Messy Spreadsheet Data | ai-clean-spreadsheet-data | clean data with ai | Workflow | todo |
 | 16 | How to Share a ChatGPT Conversation (and Stop Sharing It) | share-chatgpt-conversation | share chatgpt chat | AI Tools | todo |
 | 17 | What Not to Paste into ChatGPT: A Privacy Checklist | ai-privacy-checklist | chatgpt privacy | AI Tools | todo |
