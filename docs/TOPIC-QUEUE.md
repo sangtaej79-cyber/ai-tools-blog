@@ -53,3 +53,4 @@ Every post follows "Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
 | 20 | A Weekly Review Routine Using an AI Assistant | ai-weekly-review-routine | ai weekly review | Workflow | todo |
 | 21 | Get Useful Feedback on Your Writing from AI | ai-writing-feedback-prompt | ai writing feedback | Workflow | todo |
 | 22 | Turn a Rough Outline into a First Draft with AI | outline-to-draft-ai | ai first draft | Workflow | todo |
+| 23 | ChatGPT Plus Limit Running Out Fast? What Uses It and How to Fix It | chatgpt-usage-limits | chatgpt plus usage limit | AI Tools | published 2026-12-25 (why now: Plus, Pro and Business moved to one shared usage allowance in December and ChatGPT can now switch to higher reasoning by itself, https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) |

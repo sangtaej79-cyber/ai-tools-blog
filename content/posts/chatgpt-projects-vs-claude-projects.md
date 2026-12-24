@@ -99,7 +99,9 @@ current status, as described in
 ### How much reference material you can load
 
 ChatGPT sets a maximum number of files per project, and the limit depends on your
-plan. Check the help article above for the current numbers.
+plan. Check the help article above for the current numbers. File limits are separate from
+[the shared usage allowance on ChatGPT Plus](/chatgpt-usage-limits/), which covers higher
+reasoning, images, and Voice.
 
 Claude's knowledge base works differently on paid plans. When project knowledge gets
 close to the context limit, Claude switches to retrieval (RAG, short for retrieval

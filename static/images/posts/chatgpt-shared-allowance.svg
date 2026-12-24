@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" width="600" height="560" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">What uses the shared ChatGPT allowance on Plus</title>
+  <desc id="d">Text chats on Instant, including web search, file questions and Python, do not use the allowance. Higher reasoning, image generation, Voice and Codex tasks do. On Plus the allowance has a five-hour limit and a weekly limit, and you need room in both.</desc>
+  <rect width="600" height="560" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="540" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d" text-anchor="start">One allowance, many ways to use it</text>
+  <text x="34" y="82" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">ChatGPT Plus, December 2026</text>
+  <rect x="34" y="106" width="532" height="124" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <text x="56" y="140" font-size="19" font-weight="700" fill="#2456d6" text-anchor="start">Does not use the allowance</text>
+  <text x="56" y="170" font-size="17" font-weight="400" fill="#16181d" text-anchor="start">Text chats on Instant</text>
+  <text x="56" y="198" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Including web search, file questions, and Python</text>
+  <rect x="34" y="248" width="532" height="150" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <text x="56" y="282" font-size="19" font-weight="700" fill="#16181d" text-anchor="start">Uses the allowance</text>
+  <text x="56" y="314" font-size="17" font-weight="400" fill="#16181d" text-anchor="start">Higher reasoning</text>
+  <text x="56" y="342" font-size="17" font-weight="400" fill="#16181d" text-anchor="start">Image generation</text>
+  <text x="330" y="314" font-size="17" font-weight="400" fill="#16181d" text-anchor="start">Voice</text>
+  <text x="330" y="342" font-size="17" font-weight="400" fill="#16181d" text-anchor="start">Codex tasks</text>
+  <text x="56" y="376" font-size="16" font-weight="400" fill="#565c66" text-anchor="start">Counts even when ChatGPT switches for you</text>
+  <line x1="300" y1="400" x2="300" y2="423" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M293 422 L300 432 L307 422 Z" fill="#565c66"/>
+  <rect x="34" y="434" width="532" height="94" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="56" y="468" font-size="18" font-weight="700" fill="#16181d" text-anchor="start">Plus needs room in both limits</text>
+  <text x="56" y="498" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">Five-hour limit</text>
+  <text x="210" y="498" font-size="16" font-weight="400" fill="#16181d" text-anchor="start">+   Weekly limit</text>
+</svg>
