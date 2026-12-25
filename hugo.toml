@@ -9,6 +9,10 @@ title = "Practical AI"
 locale = "en-US"
 defaultContentLanguage = "en"
 
+# Post dates are Korean calendar dates. Without this Hugo reads them as UTC, so a
+# post pushed before 09:00 KST counts as "future" and is left out of the build (404).
+timeZone = "Asia/Seoul"
+
 enableRobotsTXT = true
 enableEmoji = false
 pluralizeListTitles = false

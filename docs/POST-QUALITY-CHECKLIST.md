@@ -61,3 +61,7 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
 - Read the opening aloud: it must state the reader's problem in plain words.
 - `python3 scripts/check_posts.py` → no ERROR lines.
 - `hugo --gc --minify` → 0 errors, 0 warnings.
+- `python3 scripts/check_posts.py --built public` right after that build → no ERROR
+  lines. Hugo skips future-dated posts without an error, and Cloudflare still reports
+  success, so this is the check that the new post's page really exists.
+- `date` is today's date in Korea (KST).

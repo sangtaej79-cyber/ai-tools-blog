@@ -171,6 +171,7 @@ and run the checks:
 ```bash
 python3 scripts/check_posts.py   # frontmatter, links, length, markers, AI-tell scan
 hugo --gc --minify               # must finish with 0 errors
+python3 scripts/check_posts.py --built public   # every published post is in the build
 ```
 
 ---

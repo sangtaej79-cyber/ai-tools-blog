@@ -3,14 +3,18 @@
 
 Usage:  python3 scripts/check_posts.py            (all posts)
         python3 scripts/check_posts.py my-slug.md (one post)
+        python3 scripts/check_posts.py --built public
+            (after `hugo`: also check that every published post is in the build)
 
 Exit code 1 if any ERROR is found. WARN lines are advice.
 """
-import os, re, sys
+import datetime, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS = os.path.join(ROOT, "content", "posts")
 REQUIRED = ["title", "description", "date", "slug", "tags", "categories", "draft"]
+# Same zone as timeZone in hugo.toml; Korea has no daylight saving time.
+KST = datetime.timezone(datetime.timedelta(hours=9))
 CATEGORIES = {"AI Tools", "Workflow"}
 AI_TELLS = [
     "in today's", "fast-paced", "delve", "game-changer", "game changer", "unlock",
@@ -52,6 +56,14 @@ def known_urls():
 
 
 def main(args):
+    built = None
+    if "--built" in args:
+        i = args.index("--built")
+        if i + 1 >= len(args) or not os.path.isdir(args[i + 1]):
+            sys.exit("ERROR --built needs the Hugo output folder, e.g. --built public")
+        built = args[i + 1]
+        args = args[:i] + args[i + 2:]
+    today = datetime.datetime.now(KST).date().isoformat()
     files = [os.path.join(POSTS, a if a.endswith(".md") else a + ".md") for a in args] or sorted(
         os.path.join(POSTS, f) for f in os.listdir(POSTS) if f.endswith(".md") and not f.startswith("_"))
     urls, slugs, errors = known_urls(), {}, 0
@@ -79,6 +91,10 @@ def main(args):
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", fm.get("date", "")):
             out.append(("ERROR", "date must be YYYY-MM-DD"))
         published = fm.get("draft", "").lower() == "false"
+        if published and fm.get("date", "") > today:
+            out.append(("ERROR", f"date {fm['date']} is after today in Korea ({today}); Hugo will skip this post"))
+        if published and built and not os.path.isfile(os.path.join(built, slug, "index.html")):
+            out.append(("ERROR", f"not in the build: {built}/{slug}/index.html is missing, so the live URL would be 404"))
 
         prose = strip_code(body)
         words = len(re.findall(r"[A-Za-z0-9']+", prose))
