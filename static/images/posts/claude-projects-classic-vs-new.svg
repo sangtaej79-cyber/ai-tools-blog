@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Classic Claude projects compared with the new version</title>
+  <desc id="d">In a classic project you start each chat yourself, and every chat uses the same instructions and files. In the new version you write in one conversation, Claude starts threads for the work, and the threads report back to that conversation.</desc>
+  <rect width="600" height="600" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="580" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d">Who starts the work?</text>
+  <text x="34" y="90" font-size="19" font-weight="700" fill="#16181d">Classic project: you do</text>
+  <g fill="#ffffff" stroke="#16181d" stroke-width="2">
+    <rect x="34" y="106" width="166" height="56" rx="12"/>
+    <rect x="217" y="106" width="166" height="56" rx="12"/>
+    <rect x="400" y="106" width="166" height="56" rx="12"/>
+  </g>
+  <g font-size="17" fill="#16181d" text-anchor="middle">
+    <text x="117" y="140">Chat 1</text>
+    <text x="300" y="140">Chat 2</text>
+    <text x="483" y="140">Chat 3</text>
+  </g>
+  <g stroke="#565c66" stroke-width="2.5">
+    <line x1="117" y1="204" x2="117" y2="174"/>
+    <line x1="300" y1="204" x2="300" y2="174"/>
+    <line x1="483" y1="204" x2="483" y2="174"/>
+  </g>
+  <g fill="#565c66">
+    <path d="M110 175 L117 165 L124 175 Z"/>
+    <path d="M293 175 L300 165 L307 175 Z"/>
+    <path d="M476 175 L483 165 L490 175 Z"/>
+  </g>
+  <rect x="34" y="204" width="532" height="50" rx="12" fill="#ffffff" stroke="#d5d9df" stroke-width="2"/>
+  <text x="300" y="235" font-size="17" fill="#16181d" text-anchor="middle">Same instructions and files for every chat</text>
+  <line x1="34" y1="284" x2="566" y2="284" stroke="#d5d9df" stroke-width="2"/>
+  <text x="34" y="324" font-size="19" font-weight="700" fill="#2456d6">New version: Claude does</text>
+  <rect x="34" y="340" width="532" height="72" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <text x="300" y="370" font-size="17" font-weight="700" fill="#16181d" text-anchor="middle">One project conversation</text>
+  <text x="300" y="396" font-size="16" fill="#565c66" text-anchor="middle">You write here, Claude splits up the work</text>
+  <g stroke="#565c66" stroke-width="2.5">
+    <line x1="117" y1="424" x2="117" y2="446"/>
+    <line x1="300" y1="424" x2="300" y2="446"/>
+    <line x1="483" y1="424" x2="483" y2="446"/>
+  </g>
+  <g fill="#565c66">
+    <path d="M110 425 L117 415 L124 425 Z"/><path d="M110 445 L117 455 L124 445 Z"/>
+    <path d="M293 425 L300 415 L307 425 Z"/><path d="M293 445 L300 455 L307 445 Z"/>
+    <path d="M476 425 L483 415 L490 425 Z"/><path d="M476 445 L483 455 L490 445 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#2456d6" stroke-width="2">
+    <rect x="34" y="458" width="166" height="56" rx="12"/>
+    <rect x="217" y="458" width="166" height="56" rx="12"/>
+    <rect x="400" y="458" width="166" height="56" rx="12"/>
+  </g>
+  <g font-size="17" fill="#16181d" text-anchor="middle">
+    <text x="117" y="492">Thread 1</text>
+    <text x="300" y="492">Thread 2</text>
+    <text x="483" y="492">Thread 3</text>
+  </g>
+  <text x="300" y="550" font-size="16" fill="#565c66" text-anchor="middle">Threads run in parallel and report back</text>
+</svg>

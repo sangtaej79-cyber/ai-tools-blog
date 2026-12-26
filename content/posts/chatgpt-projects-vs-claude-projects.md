@@ -145,7 +145,8 @@ the work into parallel threads that run in the cloud.
 Two points matter for this comparison. Projects on the new version cannot be shared
 with other members. And existing projects are being moved over for some users, with
 instructions, files, and chat history kept. If your Claude project page looks
-different from the description above, check Anthropic's help article for what changed.
+different from the description above, see
+[where your old chats went and what to do](/new-claude-projects/).
 
 ## Which one to use
 

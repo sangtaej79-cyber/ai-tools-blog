@@ -52,9 +52,11 @@ sits on the right side of the project page, and the **+** button adds files or t
 see the project's name and description, so anything you want it to know goes in the
 instructions or the files.
 
-Anthropic is also rolling out a newer version of Projects for some plans at the time
-of writing. If your project page looks different, check the current
-[help center article on projects](https://support.claude.com/en/articles/9517075-what-are-projects).
+This guide describes classic projects. If yours now opens on one conversation with a
+list of threads, see [what changed in the new Claude Projects](/new-claude-projects/).
+Anthropic's
+[help center article on projects](https://support.claude.com/en/articles/9517075-what-are-projects)
+tracks the rollout.
 
 ## What to put in
 
