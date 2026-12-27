@@ -43,7 +43,7 @@ Every post follows "Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
 | 10 | How to Export Your ChatGPT Chat History and Data | export-chatgpt-chat-history | export chatgpt chat history | AI Tools | todo |
 | 11 | How to Delete Your Gemini History and Control What Google Keeps | delete-gemini-history | delete gemini history | AI Tools | todo (low priority: Gemini limit) |
 | 12 | How to Stop AI from Making Things Up | reduce-ai-hallucinations | ai hallucinations | AI Tools | todo |
-| 13 | Claude Usage Limits: What "Limit Reached" Means and How to Plan Around It | claude-usage-limits | claude usage limit | AI Tools | todo |
+| 13 | Claude Usage Limit Reached? What It Means and How to Make It Last | claude-usage-limits | claude usage limit reached | AI Tools | published 2026-12-27 (why now: Opus 5.6 and Sonnet 5.6 arrived December 21 with thinking always on, so effort level is now the main way to save usage, and usage counts half until January 3, https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) |
 | 14 | How to Schedule Recurring Prompts in Gemini | gemini-scheduled-prompts | gemini scheduled actions | AI Tools | todo (low priority: Gemini limit) |
 | 15 | Use AI to Clean Up Messy Spreadsheet Data | ai-clean-spreadsheet-data | clean data with ai | Workflow | todo |
 | 16 | How to Share a ChatGPT Conversation (and Stop Sharing It) | share-chatgpt-conversation | share chatgpt chat | AI Tools | todo |

@@ -167,6 +167,7 @@ two switches:
 
 Open **Project settings > Usage** for token use by thread. If one thread dominates, pick a
 smaller model or a lower effort level for new threads under **Project settings > General**.
+The guide to [Claude usage limits](/claude-usage-limits/) covers the same choice for ordinary chats.
 
 By default, a thread that hits your limit continues by itself after the reset, and that
 work counts against your next window. To decide for yourself, turn off **Continue threads
