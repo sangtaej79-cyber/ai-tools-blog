@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 752" width="600" height="752" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How much should Claude forget?</title>
+  <desc id="d">One wrong detail: edit or delete it. One separate chat: turn Memory off. No saved history: use incognito. Stop for now: pause memory. Start over: reset memory.</desc>
+  <rect width="600" height="752" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="732" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d">How much should Claude forget?</text>
+  <text x="34" y="82" font-size="16" fill="#565c66">Pick the smallest step that solves it</text>
+  <rect x="34" y="106" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="106" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="158" x2="316" y2="158" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 151 L326 158 L315 165 Z" fill="#565c66"/>
+  <text x="54" y="150" font-size="18" font-weight="700" fill="#16181d">One wrong detail</text>
+  <text x="54" y="180" font-size="16" fill="#565c66">The rest is fine</text>
+  <text x="354" y="150" font-size="18" font-weight="700" fill="#2456d6">Edit or delete it</text>
+  <text x="354" y="180" font-size="16" fill="#565c66">In the topic list</text>
+  <rect x="34" y="232" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="232" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="284" x2="316" y2="284" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 277 L326 284 L315 291 Z" fill="#565c66"/>
+  <text x="54" y="276" font-size="18" font-weight="700" fill="#16181d">One separate chat</text>
+  <text x="54" y="306" font-size="16" fill="#565c66">You want to keep it</text>
+  <text x="354" y="276" font-size="18" font-weight="700" fill="#2456d6">Turn Memory off</text>
+  <text x="354" y="306" font-size="16" fill="#565c66">+ menu, before you start</text>
+  <rect x="34" y="358" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="358" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="410" x2="316" y2="410" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 403 L326 410 L315 417 Z" fill="#565c66"/>
+  <text x="54" y="402" font-size="18" font-weight="700" fill="#16181d">No saved history</text>
+  <text x="54" y="432" font-size="16" fill="#565c66">A one-time talk</text>
+  <text x="354" y="402" font-size="18" font-weight="700" fill="#2456d6">Use incognito</text>
+  <text x="354" y="432" font-size="16" fill="#565c66">Ghost icon, new chat</text>
+  <rect x="34" y="484" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="484" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="536" x2="316" y2="536" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 529 L326 536 L315 543 Z" fill="#565c66"/>
+  <text x="54" y="528" font-size="18" font-weight="700" fill="#16181d">Stop for now</text>
+  <text x="54" y="558" font-size="16" fill="#565c66">You may want it back</text>
+  <text x="354" y="528" font-size="18" font-weight="700" fill="#2456d6">Pause memory</text>
+  <text x="354" y="558" font-size="16" fill="#565c66">Saved notes are kept</text>
+  <rect x="34" y="610" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="610" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="662" x2="316" y2="662" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 655 L326 662 L315 669 Z" fill="#565c66"/>
+  <text x="54" y="654" font-size="18" font-weight="700" fill="#16181d">Start over</text>
+  <text x="54" y="684" font-size="16" fill="#565c66">Export a copy first</text>
+  <text x="354" y="654" font-size="18" font-weight="700" fill="#2456d6">Reset memory</text>
+  <text x="354" y="684" font-size="16" fill="#565c66">Cannot be undone</text>
+</svg>

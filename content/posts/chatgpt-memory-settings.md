@@ -194,6 +194,9 @@ controls**. For personal accounts, OpenAI says chats and remembered information 
 be used to improve its models while **Improve the model for everyone** is on. You can
 turn that off there.
 
+If you use Claude as well, its memory has different switches and a different reset. See [how to
+see, fix, or turn off Claude memory](/claude-memory-settings/).
+
 ## What to do next
 
 Open **Settings > Personalization > Memory** now, read what is there, and delete one
