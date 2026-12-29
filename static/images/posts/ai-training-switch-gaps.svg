@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" width="600" height="620" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">What a training switch does not cover</title>
+  <desc id="d">Rating a reply can send the whole chat as feedback. Models already trained keep past data. Copies are kept for a time for safety and service. Memory has its own settings.</desc>
+  <rect width="600" height="620" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="600" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d">Training is off. What is left?</text>
+  <text x="34" y="82" font-size="16" fill="#565c66">Four things the switch does not cover</text>
+  <rect x="34" y="106" width="236" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="324" y="106" width="242" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="277" y1="158" x2="306" y2="158" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M305 151 L316 158 L305 165 Z" fill="#565c66"/>
+  <text x="50" y="150" font-size="18" font-weight="700" fill="#16181d">You rate a reply</text>
+  <text x="50" y="180" font-size="16" fill="#565c66">Thumbs up or down</text>
+  <text x="340" y="150" font-size="18" font-weight="700" fill="#2456d6">Feedback can be used</text>
+  <text x="340" y="180" font-size="16" fill="#565c66">The whole chat may be sent</text>
+  <rect x="34" y="232" width="236" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="324" y="232" width="242" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="277" y1="284" x2="306" y2="284" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M305 277 L316 284 L305 291 Z" fill="#565c66"/>
+  <text x="50" y="276" font-size="18" font-weight="700" fill="#16181d">Models already trained</text>
+  <text x="50" y="306" font-size="16" fill="#565c66">Your past chats</text>
+  <text x="340" y="276" font-size="18" font-weight="700" fill="#2456d6">No way to undo it</text>
+  <text x="340" y="306" font-size="16" fill="#565c66">The switch looks forward</text>
+  <rect x="34" y="358" width="236" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="324" y="358" width="242" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="277" y1="410" x2="306" y2="410" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M305 403 L316 410 L305 417 Z" fill="#565c66"/>
+  <text x="50" y="402" font-size="18" font-weight="700" fill="#16181d">Safety and service</text>
+  <text x="50" y="432" font-size="16" fill="#565c66">Running the tool</text>
+  <text x="340" y="402" font-size="18" font-weight="700" fill="#2456d6">Copies kept for a time</text>
+  <text x="340" y="432" font-size="16" fill="#565c66">From 30 days to years</text>
+  <rect x="34" y="484" width="236" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="324" y="484" width="242" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="277" y1="536" x2="306" y2="536" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M305 529 L316 536 L305 543 Z" fill="#565c66"/>
+  <text x="50" y="528" font-size="18" font-weight="700" fill="#16181d">Memory</text>
+  <text x="50" y="558" font-size="16" fill="#565c66">Facts about you</text>
+  <text x="340" y="528" font-size="18" font-weight="700" fill="#2456d6">Has its own settings</text>
+  <text x="340" y="558" font-size="16" fill="#565c66">Check it separately</text>
+</svg>

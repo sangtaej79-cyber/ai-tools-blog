@@ -192,7 +192,8 @@ until something removes them. A short routine keeps it accurate:
 If you share a device or work with confidential material, also check **Data
 controls**. For personal accounts, OpenAI says chats and remembered information may
 be used to improve its models while **Improve the model for everyone** is on. You can
-turn that off there.
+turn that off there. See
+[how to stop AI training on your chats](/stop-ai-training-on-your-chats/) for the exceptions.
 
 If you use Claude as well, its memory has different switches and a different reset. See [how to
 see, fix, or turn off Claude memory](/claude-memory-settings/).
