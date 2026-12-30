@@ -94,7 +94,7 @@ summaryLength = 28
   # adsenseSlot additionally places an in-article ad unit after each post body.
   # Find both in AdSense: Account > Account information (publisher ID) and
   # Ads > By ad unit (slot ID). Also update static/ads.txt with the same pub ID.
-  adsenseClient = ""   # e.g. "ca-pub-1234567890123456"
+  adsenseClient = "ca-pub-5476740233998162"
   adsenseSlot   = ""   # e.g. "1234567890" (in-article display unit)
 
   # Optional: paste the content value of the google-site-verification meta tag.
