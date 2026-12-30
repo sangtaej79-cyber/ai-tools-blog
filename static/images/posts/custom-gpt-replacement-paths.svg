@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 752" width="600" height="752" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Your custom GPT is gone. Where to go?</title>
+  <desc id="d">You have the text: build a project. You lost the text: recover it first. It is a work account: ask your admin. It used actions: check plugins. Someone else made it: ask the creator.</desc>
+  <rect width="600" height="752" fill="#ffffff"/>
+  <rect x="10" y="10" width="580" height="732" rx="16" fill="#f6f7f9" stroke="#d5d9df"/>
+  <text x="34" y="54" font-size="22" font-weight="700" fill="#16181d">Your custom GPT is gone. Where to go?</text>
+  <text x="34" y="82" font-size="16" fill="#565c66">Find your situation on the left</text>
+  <rect x="34" y="106" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="106" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="158" x2="316" y2="158" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 151 L326 158 L315 165 Z" fill="#565c66"/>
+  <text x="54" y="150" font-size="18" font-weight="700" fill="#16181d">You have the text</text>
+  <text x="54" y="180" font-size="16" fill="#565c66">Instructions and files</text>
+  <text x="354" y="150" font-size="18" font-weight="700" fill="#2456d6">Build a project</text>
+  <text x="354" y="180" font-size="16" fill="#565c66">Paste, upload, test</text>
+  <rect x="34" y="232" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="232" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="284" x2="316" y2="284" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 277 L326 284 L315 291 Z" fill="#565c66"/>
+  <text x="54" y="276" font-size="18" font-weight="700" fill="#16181d">You lost the text</text>
+  <text x="54" y="306" font-size="16" fill="#565c66">Only old chats are left</text>
+  <text x="354" y="276" font-size="18" font-weight="700" fill="#2456d6">Recover it first</text>
+  <text x="354" y="306" font-size="16" fill="#565c66">Then build a project</text>
+  <rect x="34" y="358" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="358" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="410" x2="316" y2="410" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 403 L326 410 L315 417 Z" fill="#565c66"/>
+  <text x="54" y="402" font-size="18" font-weight="700" fill="#16181d">It is a work account</text>
+  <text x="54" y="432" font-size="16" fill="#565c66">Business or school</text>
+  <text x="354" y="402" font-size="18" font-weight="700" fill="#2456d6">Ask your admin</text>
+  <text x="354" y="432" font-size="16" fill="#565c66">Some have to Feb 28</text>
+  <rect x="34" y="484" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="484" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="536" x2="316" y2="536" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 529 L326 536 L315 543 Z" fill="#565c66"/>
+  <text x="54" y="528" font-size="18" font-weight="700" fill="#16181d">It used actions</text>
+  <text x="54" y="558" font-size="16" fill="#565c66">Linked to a service</text>
+  <text x="354" y="528" font-size="18" font-weight="700" fill="#2456d6">Check Plugins</text>
+  <text x="354" y="558" font-size="16" fill="#565c66">Or rebuild with help</text>
+  <rect x="34" y="610" width="232" height="104" rx="12" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+  <rect x="334" y="610" width="232" height="104" rx="12" fill="#ffffff" stroke="#2456d6" stroke-width="2"/>
+  <line x1="274" y1="662" x2="316" y2="662" stroke="#565c66" stroke-width="2.5"/>
+  <path d="M315 655 L326 662 L315 669 Z" fill="#565c66"/>
+  <text x="54" y="654" font-size="18" font-weight="700" fill="#16181d">Someone else made it</text>
+  <text x="54" y="684" font-size="16" fill="#565c66">You only used it</text>
+  <text x="354" y="654" font-size="18" font-weight="700" fill="#2456d6">Ask the creator</text>
+  <text x="354" y="684" font-size="16" fill="#565c66">Or write your own</text>
+</svg>

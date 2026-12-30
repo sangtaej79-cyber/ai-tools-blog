@@ -92,9 +92,9 @@ cannot change it once the conversation starts.
 ### Custom GPTs
 
 OpenAI's [GPTs article](https://help.openai.com/en/articles/8554407) says GPTs do not
-use saved memory or custom instructions. It also says custom GPTs are being retired,
-with a standard date of December 11, 2026 and a later one for some workspaces. If you
-still have access to one, your account-wide rules were never part of it.
+use saved memory or custom instructions. The standard retirement date was December 11,
+2026, with a later one for some workspaces. If yours is gone, see
+[how to rebuild a custom GPT](/custom-gpt-not-found/).
 
 ### Still missing in a regular chat?
 
