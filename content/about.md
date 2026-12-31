@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "Who writes Practical AI, how posts are put together, and what this site will never do."
+description: "Who runs Practical AI, how posts are put together, and what this site will never do."
 date: 2026-12-01
 lastmod: 2026-12-31
 slug: "about"
@@ -46,11 +46,11 @@ and no brand has ever reviewed a post before publication.
 
 No sponsored posts, no paid rankings, no "guest post" placements.
 
-## Who writes it
+## Who runs it
 
-Posts are written and edited by one person who uses AI assistants daily for writing,
-research, and small automation tasks. The name on the byline is a working pen name;
-the contact address reaches the person who writes the posts.
+Practical AI is run by one person, who is responsible for what is published here. The
+name on the byline is a pen name; the contact address reaches the person who runs the
+site.
 
 ## Privacy
 

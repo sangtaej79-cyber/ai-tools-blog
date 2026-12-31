@@ -6,8 +6,8 @@ slug: "contact"
 draft: false
 ---
 
-The fastest way to reach this site is email. It is read by the person who writes the
-posts, usually within two business days.
+The fastest way to reach this site is email. It is read by the person who runs the
+site, usually within two business days.
 
 ## Email
 
