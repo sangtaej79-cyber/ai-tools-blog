@@ -2,6 +2,7 @@
 title: "About"
 description: "Who writes Practical AI, how posts are put together, and what this site will never do."
 date: 2026-12-01
+lastmod: 2026-12-31
 slug: "about"
 draft: false
 ---
@@ -13,20 +14,25 @@ from press releases.
 ## What you will find here
 
 - **Practical guides** for features that are easy to miss and hard to search for.
-- **Comparisons** between tools or settings, judged on output quality rather than
-  marketing claims.
+- **Comparisons** between tools or settings, based on what each vendor documents rather
+  than on marketing claims.
 - **Fixes** for the errors and dead ends that interrupt work.
 
 Everything is written in English and aimed at readers in the US, UK, Canada, and
-Australia. Product interfaces change, so each guide notes the date it was last
-checked.
+Australia. Product interfaces change, so newer guides show the month they were
+checked against official documentation.
 
 ## How posts are written
 
-1. The task is done once by hand, in the tool being written about.
-2. The steps are written down while doing it, not from memory.
-3. Each claim about behaviour or limits is checked against the current interface.
-4. Anything that could not be verified is either removed or marked as unconfirmed.
+1. Each guide starts from one specific question or problem.
+2. Menu paths, limits, and plan details are checked against the vendor's official help
+   pages, and the posts link to them.
+3. Anything that cannot be confirmed there is left out or marked as unconfirmed.
+4. Prompts and templates are starting points. Try them on your own work before you rely
+   on them.
+
+These guides are based on documentation. They are not lab tests or benchmarks, and a
+post will say so clearly if it ever reports hands-on results.
 
 If a post is wrong after an update, the correction goes into the post itself with a
 new date, not into a footnote. If you spot something out of date, please
@@ -48,6 +54,6 @@ the contact address reaches the person who writes the posts.
 
 ## Privacy
 
-The short version: this site uses cookies for advertising and basic traffic
-measurement, and nothing else. The full details, including how to opt out of
+The short version: this site sets no cookies of its own to track you. Google may use
+cookies for advertising, and the hosting provider may use them for security. The full details, including how to opt out of
 personalised ads, are in the [Privacy Policy](/privacy/).

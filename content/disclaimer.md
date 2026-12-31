@@ -2,11 +2,12 @@
 title: "Disclaimer"
 description: "How to use the guides on Practical AI: general information only, tools change often, and you remain responsible for what AI output you rely on."
 date: 2026-12-11
+lastmod: 2026-12-31
 slug: "disclaimer"
 draft: false
 ---
 
-**Last updated: 11 December 2026**
+**Last updated: 31 December 2026**
 
 The guides on Practical AI are written to help you use AI assistants and everyday
 software more effectively. Please read this page before relying on anything here.
@@ -20,8 +21,8 @@ a qualified person before you act.
 ## AI tools change without notice
 
 AI products update their features, limits, pricing, and interfaces often, sometimes
-weekly. Each guide was accurate when it was last checked, but a setting or menu may
-have moved or disappeared since then. If you notice something out of date, please
+weekly. Guides are based on the vendors' official documentation at the time of
+writing, so a setting or menu may have moved or disappeared since then. If you notice something out of date, please
 [tell us](/contact/) so the post can be corrected.
 
 ## Check AI output before you use it

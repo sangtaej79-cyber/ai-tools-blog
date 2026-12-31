@@ -75,7 +75,7 @@ summaryLength = 28
 
 [params]
   # One-line description used in meta tags, the hero and the footer.
-  description = "Practical, tested tips for getting more out of AI assistants and the digital tools you already use."
+  description = "Practical guides to settings, prompts, and workflows for the AI assistants and digital tools you already use."
 
   # Home page hero copy
   heroEyebrow = "AI · Digital tools · Workflow"

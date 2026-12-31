@@ -183,7 +183,7 @@ Everything user-facing lives in `hugo.toml`:
 ```toml
 baseURL     = "https://readpracticalai.com/"       # change to the live domain
 title       = "Practical AI"                     # header, footer, titles
-description = "Practical, tested tips …"           # meta description + hero deck
+description = "Practical guides to settings …"     # meta description + hero deck
 heroTitle   = "Get more out of the AI tools you already use."
 author      = "James J."                            # byline, structured data
 contactEmail = "sangtaej79@gmail.com"              # Contact page + Privacy Policy
@@ -205,12 +205,12 @@ Already built in:
 
 - **Home / About / Contact / Privacy Policy** in the top nav and the footer, plus a
   **Disclaimer** page in the footer.
-- **Privacy Policy** with the Google/AdSense third-party cookie disclosure (DoubleClick
-  DART cookie), personalisation opt-out links (Google Ads Settings, aboutads.info,
+- **Privacy Policy** with the Google/AdSense third-party cookie disclosure (current
+  Google wording), personalisation opt-out links (Google Ads Settings, aboutads.info,
   NAI, Your Online Choices), EEA/UK/Swiss consent wording, US state privacy rights,
   children's privacy, retention and contact sections.
 - **`/robots.txt`** with a sitemap line, and automatic **`/sitemap.xml`** (tag and
-  category listing pages are left out of it on purpose).
+  category listing pages are left out of it on purpose and carry `noindex, follow`).
 - **Canonical, description, Open Graph, Twitter card** and **JSON-LD** (`BlogPosting` +
   `BreadcrumbList` on posts, `WebSite` on the home page) generated from frontmatter.
 - **`/ads.txt`** placeholder.

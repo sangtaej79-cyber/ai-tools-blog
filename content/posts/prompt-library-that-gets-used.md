@@ -28,7 +28,7 @@ Three patterns show up in nearly every abandoned collection:
 
 Fix those three and the library starts paying for itself in a week.
 
-## The structure that holds up
+## A simple structure to start with
 
 One folder per recurring job, one file per prompt, nothing nested deeper than that:
 

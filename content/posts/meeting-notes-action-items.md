@@ -1,5 +1,5 @@
 ---
-title: "Turn Meeting Notes into Action Items with AI: A Prompt That Holds Up"
+title: "Turn Meeting Notes into Action Items with AI: A Reusable Prompt"
 description: "A reusable prompt and a three-step routine that turn raw meeting notes or a transcript into a checked list of owners, tasks, and due dates."
 date: 2026-12-19
 slug: "meeting-notes-action-items"

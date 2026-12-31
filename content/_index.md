@@ -1,9 +1,10 @@
 ---
 title: "Home"
-description: "Practical, tested tips for getting more out of AI assistants and the digital tools you already use."
+description: "Practical guides to settings, prompts, and workflows for the AI assistants and digital tools you already use."
 draft: false
 ---
 
-We test the small, everyday features that big reviews skip — custom instructions,
-prompt habits, automation shortcuts, and the settings that decide whether a tool
-saves you twenty minutes or wastes them.
+This site covers the small, everyday features that big reviews skip: custom
+instructions, prompt habits, projects, memory, and the settings that decide how useful
+a tool is day to day. Product details come from each tool's official help pages, linked
+in the posts.

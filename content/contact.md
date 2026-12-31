@@ -15,10 +15,10 @@ posts, usually within two business days.
 
 Use it for:
 
-- **Corrections** — a step, price, screenshot, or setting that no longer matches
+- **Corrections** — a step, price, or setting that no longer matches
   what you see. Please include the post title and, if you can, the date you checked.
 - **Questions about a guide** — if a step was ambiguous, that is useful feedback.
-- **Licensing or permissions** — for reusing text or screenshots.
+- **Licensing or permissions** — for reusing text or diagrams.
 
 ## What is not accepted
 

@@ -37,7 +37,12 @@
 <meta name="author" content="{{ . }}">
 {{- end }}
 <link rel="canonical" href="{{ .Permalink }}">
+{{- /* Tag and category listings only repeat links to posts, so keep them out of search */}}
+{{- if in (slice "taxonomy" "term") .Kind }}
+<meta name="robots" content="noindex, follow">
+{{- else }}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+{{- end }}
 {{- with site.Params.googleSiteVerification }}
 <meta name="google-site-verification" content="{{ . }}">
 {{- end }}

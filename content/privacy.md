@@ -2,11 +2,12 @@
 title: "Privacy Policy"
 description: "What data this site collects, how cookies and Google AdSense are used, and how to opt out of personalised advertising."
 date: 2026-12-01
+lastmod: 2026-12-31
 slug: "privacy"
 draft: false
 ---
 
-**Last updated: 1 December 2026**
+**Last updated: 31 December 2026**
 
 This policy explains what information Practical AI collects when you visit, how
 cookies are used for advertising, and what you can do about it. It applies to this
@@ -38,6 +39,9 @@ A cookie is a small text file placed on your device by a website. This site sets
 cookies of its own for tracking readers. Cookies may be placed by the third-party
 services described below, and by our advertising partners.
 
+If you use the light/dark button, your choice is saved in your browser's local storage.
+It stays on your device and is not sent to us.
+
 | Provider | Purpose | What it may store |
 | --- | --- | --- |
 | Google AdSense | Serving and measuring ads | Ad delivery history, approximate location, ad interaction |
@@ -54,9 +58,10 @@ cookies, web beacons, and similar technologies to collect information about your
 activity on this site and other sites in order to provide advertising based on your
 visits.
 
-- Google, as a third-party vendor, uses cookies to serve ads on this site.
-- The DoubleClick DART cookie enables Google and its partners to serve ads to you
-  based on your visit to this site and other sites on the Internet.
+- Third-party vendors, including Google, use cookies to serve ads based on your prior
+  visits to this site or other websites.
+- Google's use of advertising cookies enables it and its partners to serve ads to you
+  based on your visit to this site and/or other sites on the Internet.
 
 You may opt out of personalised advertising in these ways:
 
@@ -75,8 +80,8 @@ For more on how Google uses data from sites that use its services, see
 
 If you visit from the European Economic Area, the United Kingdom, or Switzerland,
 Google asks for your consent before using cookies for advertising, through a
-Google-certified consent management platform. You can change or withdraw that choice
-at any time using the consent link or the settings on this site. Where consent is
+Google-certified consent management platform. You can withdraw that choice at
+any time by clearing this site's cookies and data in your browser, or email us for help. Where consent is
 required and not given, ads are limited to non-personalised advertising.
 
 ### US state privacy rights

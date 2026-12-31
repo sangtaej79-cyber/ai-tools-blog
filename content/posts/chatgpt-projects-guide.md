@@ -90,7 +90,7 @@ If you have not set up your general instructions yet, read
 first. The same rule applies here: write what the assistant must do, not what you
 like.
 
-Keep them short, because every line applies to every chat. A structure that holds up:
+Keep them short, because every line applies to every chat. A structure to start from:
 
 ```text
 This project: [one sentence on what the work is and who it is for]

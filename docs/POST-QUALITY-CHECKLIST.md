@@ -18,6 +18,8 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
   reached, use only points that at least two independent, recent guides agree on, and
   leave out numbers that change often (file limits, prices, quotas).
 - No invented anecdotes, test results, benchmarks, or screenshots.
+- Never say or imply that we tested, tried, or used something ("tested", "we found",
+  "holds up", "proven") unless it really happened. Telling the reader to test is fine.
 - A published post contains no `[VERIFY]`, `[ADD SCREENSHOT]`, or `TODO` markers
   (the check script fails on them). If something cannot be confirmed, cut it.
 - Use "at the time of writing" for anything that changes, and name the official
