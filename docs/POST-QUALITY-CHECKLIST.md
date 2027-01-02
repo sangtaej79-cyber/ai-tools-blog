@@ -9,6 +9,10 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
   docs/TOPIC-QUEUE.md. Its `todo` rows are fallback ideas, not an order.
 - Check `content/posts/` first: no second post on the same query.
 - Write down the one query the post answers (e.g. "how to use chatgpt projects").
+- **One reader, one takeaway (owner's rule, 2027-01-02).** Before drafting, write one
+  sentence: "For <who>, this post gives <one thing they can do after reading>." Do not
+  print it in the post. Log it in the status cell of docs/TOPIC-QUEUE.md as
+  `for: <who> -> <takeaway>`, and before publishing check that the post delivers it.
 - Answer that query in the first screen: a 1-paragraph problem, then a short
   "Quick setup" / "Short answer" list. Details come after.
 
@@ -37,8 +41,14 @@ pass this list before it is pushed. Run `python3 scripts/check_posts.py` and
 ## 3. Structure
 - Frontmatter matches the spec: title, description (120-160 chars), date, slug,
   tags, categories ("AI Tools" or "Workflow"), draft: false.
+- **Title states what the reader gets, in plain words (owner's rule, 2027-01-02).**
+  Promise only what the body delivers: no hype, no stretching the title to fit more in.
 - `##` / `###` headings, paragraphs of 2-4 sentences, prompts in ```` ```text ```` blocks.
 - At least one table where options or trade-offs are compared.
+- **Before and after, prompt posts only (owner's rule, 2027-01-02).** When a post teaches
+  how to write a prompt or instruction, show the weak and the improved wording side by
+  side and label them as an example. Show the prompt text only: no made-up AI replies
+  and no claim about how much better the result is.
 - An FAQ only when the questions are real and the answers are supported by sources.
   Do not add FAQ structured data (Google no longer shows it for most sites).
 - Ends with `## What to do next` and one concrete action, followed by a

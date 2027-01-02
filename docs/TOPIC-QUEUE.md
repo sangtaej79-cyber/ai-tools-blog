@@ -23,7 +23,7 @@ one topic. This file records what was chosen and keeps spare ideas.
 6. If nothing passes, use the most relevant `todo` row below that passes step 4.
 
 Log the choice here in the same commit as the post: add a row, or update the existing
-one, with `published YYYY-MM-DD (why now: <reason, source URL>)`. `todo` rows are ideas,
+one, with `published YYYY-MM-DD (why now: <reason, source URL>; for: <who> -> <takeaway>)`. `todo` rows are ideas,
 not an order. If an idea is outdated or unsupportable, mark it `skipped: <reason>`.
 Every post follows "Latest state only" in docs/POST-QUALITY-CHECKLIST.md.
 
